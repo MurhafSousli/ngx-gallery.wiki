@@ -12,12 +12,12 @@ import { TabComponent } from './steps/tab';
 @Component({
   template: `
     <gallery id="slides"
-             [thumbPosition]="'top'"
-             [thumbWidth]="200"
              [items]="slides"
              [gestures]="false"
              [nav]="false"
              [counter]="false"
+             [thumbPosition]="'top'"
+             [thumbWidth]="200"
              [disableThumb]="true">
     </gallery>
   `
