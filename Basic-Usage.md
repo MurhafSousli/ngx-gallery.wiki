@@ -6,7 +6,9 @@
 import { Component, OnInit } from '@angular/core';
 import { GalleryItem, ImageItem } from 'ng-gallery';
 
-@Component({...})
+@Component({
+  template: '<gallery id="basic" [items]="items" thumbPosition="left"></gallery>'
+})
 export class AppComponent implements OnInit {
 
   items: GalleryItem[];
