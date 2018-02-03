@@ -1,0 +1,28 @@
+![image](https://user-images.githubusercontent.com/8130692/35766108-8c9c9846-08e2-11e8-9c01-6b3ac30cb064.png)
+
+```ts
+import { Component, OnInit } from '@angular/core';
+import { Gallery, Lightbox, GalleryItem } from 'ng-gallery';
+
+@Component({
+  template: `
+    <div class="grid">
+      <div class="grid-item" *ngFor="let item of items; let i = index" (click)="lightbox.open(i)">
+        <img [src]="item.data.thumbnail">
+      </div>
+    </div>
+  `
+})
+export class AppComponent implements OnInit {
+
+  items: GalleryItem[];
+
+  constructor(public lightbox: Lightbox, public gallery: Gallery) { }
+
+  ngOnInit() {
+    this.gallery.ref('lightbox').load(items);
+  }
+}
+```
+
+See [Lightbox Example](http://localhost:4200/#/lightbox).
