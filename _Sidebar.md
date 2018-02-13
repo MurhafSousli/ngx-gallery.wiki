@@ -8,6 +8,8 @@
 
 **[Advanced Usage](https://github.com/MurhafSousli/ng-gallery/wiki/Advanced-Usage)**
 
+**[Gallerize Directive](https://github.com/MurhafSousli/ng-gallery/wiki/Gallerize-directive)
+
 **[Gallery API](https://github.com/MurhafSousli/ng-gallery/wiki/Gallery-API)**
 
 **[Config API](https://github.com/MurhafSousli/ng-gallery/wiki/Config-API)**
