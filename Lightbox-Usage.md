@@ -2,7 +2,7 @@
 
 ```ts
 import { Component, OnInit } from '@angular/core';
-import { Gallery, Lightbox, GalleryItem } from 'ng-gallery';
+import { Gallery, Lightbox, GalleryItem } from '@ngx-gallery/core';
 
 @Component({
   template: `
