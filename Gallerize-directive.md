@@ -1,5 +1,3 @@
-## Gallerize Usage
-
 1. Make sure `@ngx-gallery/core @ngx-gallery/lightbox @angular/cdk` are installed
 
 2. Install it with npm or yarn
