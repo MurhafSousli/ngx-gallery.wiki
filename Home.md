@@ -19,7 +19,7 @@
 
 Install it with npm
 
-`$ npm install --save @angular/cdk ng-gallery`
+`$ npm install --save @angular/cdk @ngx-gallery/core`
 
 This plugin depends on Angular CDK for the lightbox feature, you don't need to import anything from the CDK, just make sure that it is installed in the project.
 
@@ -39,7 +39,7 @@ map: {
   '@angular/cdk/portal': 'node_modules/@angular/cdk/bundles/cdk-portal.umd.js',
   '@angular/cdk/overlay': 'node_modules/@angular/cdk/bundles/cdk-overlay.umd.js',
   '@angular/cdk/scrolling': 'node_modules/@angular/cdk/bundles/cdk-scrolling.umd.js',
-  'ng-gallery': 'node_modules/ng-gallery/bundles/ng-gallery.umd.js',
+  '@ngx-gallery/core': 'node_modules/@ngx-gallery/core/bundles/ngx-gallery-core.umd.js',
 }
 ```
 
@@ -63,7 +63,7 @@ import { GalleryModule } from 'ng-gallery';
 #### 2. Import gallery styles `src/styles.scss`
 
 ```scss
-@import '~ng-gallery/styles/ng-gallery';
+@import '~@ngx-gallery/core/styles/gallery';
 ```
 
 #### 3. Load items into the gallery
@@ -83,7 +83,7 @@ To install via npm, use the following command:
 
 `$ npm install --save hammer.js`
 
-After installing, import it on your app's root module
+After installing, import it into your app's root module
 
 ```ts
 import 'hammerjs';
@@ -91,7 +91,7 @@ import 'hammerjs';
 
 ## Issues
 
-If you identify any errors in this module, or have an idea for an improvement, please open an [issue](https://github.com/MurhafSousli/ng-gallery/issues). I am excited to see what the community thinks of this project, and I would love your input!
+If you identify any errors in this module or have an idea for an improvement, please open an [issue](https://github.com/MurhafSousli/ng-gallery/issues). I am excited to see what the community thinks of this project, and I would love your input!
 
 ## Author
 
