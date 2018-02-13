@@ -13,18 +13,19 @@ export class AppComponent implements OnInit {
 
   items: GalleryItem[];
 
-  // Assume your data looks like this
-  imageData = [
-    {
-      srcUrl: 'https://example.com/images/twins_960.jpg',
-      previewUrl: 'https://example.com/images/twins_250.jpg'
-    }
-    // ... more items
-  ];
-
   ngOnInit() {
-    this.items = this.imageData.map(item => new ImageItem(item.srcUrl, item.previewUrl));
+    this.items = imageData.map(item => new ImageItem(item.srcUrl, item.previewUrl));
   }
 }
+```
+// Assume your data looks like this
+```ts
+imageData = [
+  {
+    srcUrl: 'https://example.com/images/twins_960.jpg',
+    previewUrl: 'https://example.com/images/twins_250.jpg'
+  }
+  // ... more items
+];
 ```
 See [Basic Example](http://localhost:4200/#/basic).
