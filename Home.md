@@ -34,7 +34,7 @@ or
 #### 1. Import `GalleryModule` in the root module
 
 ```ts
-import { GalleryModule } from 'ng-gallery';
+import { GalleryModule } from '@ngx-gallery/core';
 
 @NgModule({
  imports: [
@@ -56,6 +56,7 @@ import { GalleryModule } from 'ng-gallery';
 - See [Mixed Content Example](https://murhafsousli.github.io/ng-gallery/#/mixed).
 - See [Lightbox Example](https://murhafsousli.github.io/ng-gallery/#/lightbox).
 - See [Advanced Example](https://murhafsousli.github.io/ng-gallery/#/advanced).
+- See [Auto-detect Example](https://murhafsousli.github.io/ng-gallery/#/auto-detect).
 
 ## Gesture Support (optional)
 
