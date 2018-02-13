@@ -2,7 +2,7 @@
 
 ```ts
 import { Component, OnInit } from '@angular/core';
-import { Gallery, GalleryRef, ImageItem, VideoItem, YoutubeItem } from '../../gallery';
+import { Gallery, GalleryRef, ImageItem, VideoItem, YoutubeItem } from '@ngx-gallery/core';
 
 @Component({
   template: '<gallery id="{{galleryId}}"></gallery>'
