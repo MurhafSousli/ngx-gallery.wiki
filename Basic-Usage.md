@@ -23,12 +23,7 @@ export class AppComponent implements OnInit {
   ];
 
   ngOnInit() {
-    this.items = this.imageData.map(item => {
-      return new ImageItem({
-        src: item.srcUrl,
-        thumbSrc: item.previewUrl
-      });
-    });
+    this.items = this.imageData.map(item => new ImageItem(item.srcUrl, item.previewUrl));
   }
 }
 ```
