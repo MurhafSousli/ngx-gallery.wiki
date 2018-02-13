@@ -1,7 +1,7 @@
 <p align="center">
-  <img height="150px" width="150px" src="https://rawgit.com/MurhafSousli/ng-gallery/master/src/assets/logo.svg" style="max-width:100%;">
+  <img width="150px" src="https://user-images.githubusercontent.com/8130692/36171173-ad0da54c-1112-11e8-85bf-843c5f70efdc.png" style="max-width:100%;">
 </p>
-<h1 align="center">Angular Gallery</h1>
+<h1 align="center">Angular Gallery v2.0.0 beta</h1>
 
 **Angular Gallery** simplifies the process of creating beautiful galleries for the web and mobile devices.
 
