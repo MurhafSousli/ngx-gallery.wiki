@@ -17,46 +17,28 @@
 
 ## Installation
 
-Install it with npm
+### GalleryModule
+
+Creates Gallery component
+
+Install it with npm or yarn
 
 `$ npm install --save @ngx-gallery/core`
 
-or with Yarn
+or 
 
 `$ yarn add @ngx-gallery/core`
-
-### SystemJS
-
-If you are using SystemJS, you should also adjust your configuration to point to the UMD bundle.
-
-In your systemjs config file, `map` needs to tell the System loader where to look for `cdk` and `ng-gallery`:
-
-```js
-map: {
-  '@angular/cdk': 'node_modules/@angular/cdk/bundles/cdk.umd.js',
-  '@angular/cdk/bidi': 'node_modules/@angular/cdk/bundles/cdk-bidi.umd.js',
-  '@angular/cdk/coercion': 'node_modules/@angular/cdk/bundles/cdk-coercion.umd.js',
-  '@angular/cdk/keycodes': 'node_modules/@angular/cdk/bundles/cdk-keycodes.umd.js',
-  '@angular/cdk/platform': 'node_modules/@angular/cdk/bundles/cdk-platform.umd.js',
-  '@angular/cdk/portal': 'node_modules/@angular/cdk/bundles/cdk-portal.umd.js',
-  '@angular/cdk/overlay': 'node_modules/@angular/cdk/bundles/cdk-overlay.umd.js',
-  '@angular/cdk/scrolling': 'node_modules/@angular/cdk/bundles/cdk-scrolling.umd.js',
-  '@ngx-gallery/core': 'node_modules/@ngx-gallery/core/bundles/ngx-gallery-core.umd.js',
-}
-```
 
 ## Usage
 
 #### 1. Import `GalleryModule` in the root module
 
 ```ts
-import { BrowserAnimationsModule } from  '@angular/platform-browser/animations';
 import { GalleryModule } from 'ng-gallery';
 
 @NgModule({
  imports: [
     // ...
-    BrowserAnimationsModule,
     GalleryModule.forRoot(config?)
  ]
 })
