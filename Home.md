@@ -19,9 +19,11 @@
 
 Install it with npm
 
-`$ npm install --save @angular/cdk @ngx-gallery/core`
+`$ npm install --save @ngx-gallery/core`
 
-This plugin depends on Angular CDK for the lightbox feature, you don't need to import anything from the CDK, just make sure that it is installed in the project.
+or with Yarn
+
+`$ yarn add @ngx-gallery/core`
 
 ### SystemJS
 
