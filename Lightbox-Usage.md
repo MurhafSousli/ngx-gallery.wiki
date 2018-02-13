@@ -1,7 +1,5 @@
 ![image](https://user-images.githubusercontent.com/8130692/35766108-8c9c9846-08e2-11e8-9c01-6b3ac30cb064.png)
 
-## Gallery Lightbox
-
 1. Make sure `@ngx-gallery/core` is installed
 
 2. Install it with npm or yarn
