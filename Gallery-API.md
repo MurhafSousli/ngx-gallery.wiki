@@ -1,12 +1,12 @@
 
 ### Gallery Service
 
-| Name                        | Description                                         |
-| --------------------------- | --------------------------------------------------- |
-| **ref(id?)**                | Get `GalleryRef` by id                              |
-| **resetAll()**              | Reset all gallery instances                         |
-| **destroy(id?)**            | Destroy gallery instance by Id                      |
-| **destroyAll()**            | Destroy all galleries instances                     |
+| Name                        | Description                                            |
+| --------------------------- | ------------------------------------------------------ |
+| **ref(id?)**                | Get `GalleryRef` by id                                 |
+| **resetAll()**              | Reset all gallery instances                            |
+| **destroy(id?)**            | Destroy gallery instance by Id                         |
+| **destroyAll()**            | Destroy all galleries instances                        |
 
 ### GalleryRef
 
