@@ -28,4 +28,4 @@ imageData = [
   // ... more items
 ];
 ```
-See [Basic Example](http://localhost:4200/#/basic).
+See [Basic Example](https://stackblitz.com/edit/ngx-gallery?file=app%2Fapp.component.ts).
