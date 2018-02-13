@@ -2,7 +2,7 @@
 
 ```ts 
 import { Component, OnInit } from '@angular/core';
-import { GalleryItem } from 'ng-gallery';
+import { GalleryItem } from '@ngx-gallery/core';
 
 import { SlideOneComponent } from './steps/slide-one';
 import { SlideTwoComponent } from './steps/slide-two';
