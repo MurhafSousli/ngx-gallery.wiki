@@ -4,7 +4,7 @@
 
 ```ts
 import { Component, OnInit } from '@angular/core';
-import { GalleryItem, ImageItem } from 'ng-gallery';
+import { GalleryItem, ImageItem } from '@ngx-gallery/core';
 
 @Component({
   template: '<gallery id="basic" [items]="items" thumbPosition="left"></gallery>'
