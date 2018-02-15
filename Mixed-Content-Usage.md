@@ -12,24 +12,6 @@ export class AppComponent implements OnInit {
   galleryId = 'mixed';
   galleryRef: GalleryRef = this.gallery.ref(this.galleryId);
 
-  // Assume your data looks like this
-  arr = [
-    {
-      type: 'image',
-      src: 'assets/img/img1.jpg',
-      thumbSrc: 'assets/img/thumb/img1.jpg'
-    },
-    {
-      type: 'video',
-      src:  'http://clips.vorwaerts-gmbh.de/big_buck_bunny.mp4',
-      thumbSrc: 'assets/img1.jpg'
-    },
-    {
-      type: 'youtube',
-      src: 'GlIzuTQGgzs'   // youtube video id
-    }
-  ];
-
   constructor(private gallery: Gallery) { }
 
   ngOnInit() {
@@ -43,11 +25,30 @@ export class AppComponent implements OnInit {
           return new YoutubeItem(item.src);
       }
     };
-    this.arr.map(item => {
-      this.galleryRef.addItem(switchItem(item));
-    });
+    items.map(item => this.galleryRef.addItem(switchItem(item));
   }
 }
 ```
 
-See [Mixed Content Example](http://localhost:4200/#/mixed).
+Assume your data looks like this
+
+```ts
+items = [
+  {
+    type: 'image',
+    src: 'assets/img/img1.jpg',
+    thumbSrc: 'assets/img/thumb/img1.jpg'
+  },
+  {
+    type: 'video',
+    src:  'http://clips.vorwaerts-gmbh.de/big_buck_bunny.mp4',
+    thumbSrc: 'assets/img1.jpg'
+  },
+  {
+    type: 'youtube',
+    src: 'GlIzuTQGgzs'   // youtube video id
+  }
+];
+```
+
+See [Mixed Content Example](https://murhafsousli.github.io/ngx-gallery/#/mixed).
