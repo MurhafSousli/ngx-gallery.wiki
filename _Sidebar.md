@@ -1,8 +1,8 @@
 **[Getting Started](https://github.com/MurhafSousli/ngx-gallery/wiki)**
 
 * [Core installation](https://github.com/MurhafSousli/ngx-gallery/core)
-* [Lightbox installation(https://github.com/MurhafSousli/ngx-gallery/lightbox)
-* [Gallerize installation(https://github.com/MurhafSousli/ngx-gallery/gallerize)
+* [Lightbox installation](https://github.com/MurhafSousli/ngx-gallery/lightbox)
+* [Gallerize installation](https://github.com/MurhafSousli/ngx-gallery/gallerize)
 
 **[Basic Usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Basic-Usage)**
 
