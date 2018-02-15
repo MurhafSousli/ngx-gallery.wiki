@@ -18,7 +18,9 @@ export class AppComponent implements OnInit {
   }
 }
 ```
-// Assume your data looks like this
+
+Assume your data looks like this
+
 ```ts
 imageData = [
   {
@@ -28,4 +30,4 @@ imageData = [
   // ... more items
 ];
 ```
-See [Basic Example](https://stackblitz.com/edit/ngx-gallery?file=app%2Fapp.component.ts).
+See [Demo Basic Example](https://murhafsousli.github.io/ngx-gallery/#/basic), [Stackblitz Basic Example](https://stackblitz.com/edit/ngx-gallery?file=app%2Fapp.component.ts).
