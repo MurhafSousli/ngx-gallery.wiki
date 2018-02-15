@@ -1,15 +1,19 @@
-**[Getting Started](https://github.com/MurhafSousli/ng-gallery/wiki)**
+**[Getting Started](https://github.com/MurhafSousli/ngx-gallery/wiki)**
 
-**[Basic Usage](https://github.com/MurhafSousli/ng-gallery/wiki/Basic-Usage)**
+* [Core installation](https://github.com/MurhafSousli/ngx-gallery/core)
+* [Lightbox installation(https://github.com/MurhafSousli/ngx-gallery/lightbox)
+* [Gallerize installation(https://github.com/MurhafSousli/ngx-gallery/gallerize)
 
-**[Mixed Content Usage](https://github.com/MurhafSousli/ng-gallery/wiki/Mixed-Content-Usage)**
+**[Basic Usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Basic-Usage)**
 
-**[Lightbox Usage](https://github.com/MurhafSousli/ng-gallery/wiki/Lightbox-Usage)**
+**[Mixed Content Usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Mixed-Content-Usage)**
 
-**[Advanced Usage](https://github.com/MurhafSousli/ng-gallery/wiki/Advanced-Usage)**
+**[Lightbox Usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Lightbox-Usage)**
 
-**[Gallerize Directive](https://github.com/MurhafSousli/ng-gallery/wiki/Gallerize-directive)**
+**[Advanced Usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Advanced-Usage)**
 
-**[Gallery API](https://github.com/MurhafSousli/ng-gallery/wiki/Gallery-API)**
+**[Gallerize Directive](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-directive)**
 
-**[Config API](https://github.com/MurhafSousli/ng-gallery/wiki/Config-API)**
+**[Gallery API](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-API)**
+
+**[Config API](https://github.com/MurhafSousli/ngx-gallery/wiki/Config-API)**
