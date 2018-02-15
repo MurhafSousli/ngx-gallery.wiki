@@ -1,17 +1,13 @@
 
 ## Installation
 
-### GalleryModule
-
-Creates Gallery component
-
 **NPM**
 
-`$ npm install --save @ngx-gallery/core`
+`$ npm install --save @ngx-gallery/core @ngx-gallery/lightbox @angular/cdk`
 
 **YARN**
 
-`$ yarn add @ngx-gallery/core`
+`$ yarn add @ngx-gallery/core @ngx-gallery/lightbox @angular/cdk`
 
 ## Usage
 
