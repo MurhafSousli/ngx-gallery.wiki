@@ -1,0 +1,53 @@
+
+## Installation
+
+**NPM**
+
+`$ npm install --save @ngx-gallery/core`
+
+**YARN**
+
+`$ yarn add @ngx-gallery/core`
+
+## Usage
+
+#### 1. Import `GalleryModule` in the root module
+
+```ts
+import { GalleryModule } from '@ngx-gallery/core';
+
+@NgModule({
+ imports: [
+    // ...
+    GalleryModule.forRoot(config?)
+ ]
+})
+```
+
+#### 2. Import gallery styles `src/styles.scss`
+
+```scss
+@import '~@ngx-gallery/core/styles/gallery';
+```
+
+#### 3. Load items into the gallery
+
+- See [Basic Example](https://murhafsousli.github.io/ng-gallery/#/basic).
+- See [Mixed Content Example](https://murhafsousli.github.io/ng-gallery/#/mixed).
+- See [Advanced Example](https://murhafsousli.github.io/ng-gallery/#/advanced).
+
+## Gesture Support (optional)
+
+Gallery Module relies on HammerJS for gestures, make sure it is loaded into the application.
+
+*You can add HammerJS to your application via [npm](https://www.npmjs.com/package/hammerjs), a CDN (such as the [Google CDN](https://developers.google.com/speed/libraries/#hammerjs)), or served directly from your app.*
+
+To install via npm, use the following command:
+
+`$ npm install --save hammer.js`
+
+After installing, import it into your app's root module
+
+```ts
+import 'hammerjs';
+```
