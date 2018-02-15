@@ -56,4 +56,4 @@ export class AppComponent implements OnInit {
 }
 ```
 
-See [Lightbox Example](http://localhost:4200/#/lightbox).
+See [Lightbox Example](https://murhafsousli.github.io/ngx-gallery/#/lightbox), [Stackblitz](https://stackblitz.com/edit/ngx-gallery?file=app%2Fapp.component.ts)
