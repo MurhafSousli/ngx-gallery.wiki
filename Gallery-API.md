@@ -16,9 +16,8 @@
 | **[thumbHeight]**        | 90            | Thumbnail height                                        |
 | **[thumbPosition]**      | `top`         | Thumbnails position `top` | `left` | `right` | `bottom` |
 | **[disableThumb]**       | false         | Disable Thumbnails clicks                               |
-| **(indexChange)**        |               | Thumbnails position `top` | `left` | `right` | `bottom` |
-| **(itemsChange)**        |               | Disable Thumbnails clicks                               |
-
+| **(indexChange)**        |               | Stream that emits when current index is changed         |
+| **(itemsChange)**        |               | Stream that emits when loaded items index is changed    |
 
 ### Gallery Service
 
