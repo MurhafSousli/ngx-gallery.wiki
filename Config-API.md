@@ -6,7 +6,7 @@
 | **gestures**           | true          | Use touch events (require hammer.js)                    |
 | **loop**               | false         | loop for `next()` and `prev()` functions                |
 | **panSensitivity**     | 25            | Sliding sensitivity                                     |
-| **slidingDirection**   | `horizontal`  | Set sliding direction `horizontal` | `vertical`         |
+| **slidingDirection**   | `horizontal`  | Set sliding direction `horizontal` or `vertical`        |
 | **zoomOut**            | 0             | Zoom out of the main slider                             |
 | **counter**            | true          | Show counter                                            |
 | **dots**               | false         | Show dots navigation                                    |
