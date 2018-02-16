@@ -6,14 +6,14 @@
 | **gestures**           | true          | Use touch events (require hammer.js)                    |
 | **loop**               | false         | loop for `next()` and `prev()` functions                |
 | **panSensitivity**     | 25            | Sliding sensitivity                                     |
-| **slidingDirection**   | `horizontal`  | Set sliding direction `horizontal` or `vertical`        |
+| **slidingDirection**   | `horizontal`  | Set sliding direction `horizontal`, `vertical`          |
 | **zoomOut**            | 0             | Zoom out of the main slider                             |
 | **counter**            | true          | Show counter                                            |
 | **dots**               | false         | Show dots navigation                                    |
 | **thumb**              | true          | Show thumbnails navigation                              |
 | **thumbWidth**         | 120           | Thumbnail width                                         |
 | **thumbHeight**        | 90            | Thumbnail height                                        |
-| **thumbPosition**      | `top`         | Thumbnails position `top` | `left` | `right` | `bottom` |
+| **thumbPosition**      | `top`         | Thumbnails position `top`, `left`, `right`, `bottom`    |
 | **disableThumb**       | false         | Disable Thumbnails clicks                               |
 
 ### Lightbox Config
