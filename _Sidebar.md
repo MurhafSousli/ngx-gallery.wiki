@@ -14,7 +14,7 @@
  
 * [Create custom template](https://github.com/MurhafSousli/ngx-gallery/wiki/Custom-gallery-item-template)
 
-**[Gallerize Directive](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-directive)**
+**[Auto-detect Usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-directive)**
 
 **[Gallery Accessibility](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-Accessibility)**
 
