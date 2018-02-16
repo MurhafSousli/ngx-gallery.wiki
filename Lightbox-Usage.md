@@ -1,5 +1,13 @@
-![image](https://user-images.githubusercontent.com/8130692/35766108-8c9c9846-08e2-11e8-9c01-6b3ac30cb064.png)
+To use open a gallery in a lightbox, first, we need to create a new gallery reference using the [Gallery](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-API#gallery-service) service, then load the items into it and then we open it in the lightbox
 
+#### 1. [Create gallery items](https://github.com/MurhafSousli/ngx-gallery/wiki/Create-gallery-items)
+
+#### 2. Load the items into the gallery
+
+#### 3. Use the lightbox service to open the gallery
+
+**Example:**
+ 
 ```ts
 import { Component, OnInit } from '@angular/core';
 import { Gallery, GalleryItem } from '@ngx-gallery/core';
@@ -29,3 +37,10 @@ export class AppComponent implements OnInit {
 ```
 
 See [Lightbox Example](https://murhafsousli.github.io/ngx-gallery/#/lightbox), [Stackblitz](https://stackblitz.com/edit/ngx-gallery?file=app%2Fapp.component.ts)
+
+**Lightbox screenshot:**
+
+![image](https://user-images.githubusercontent.com/8130692/35766108-8c9c9846-08e2-11e8-9c01-6b3ac30cb064.png)
+
+
+Moreover, There is a directive `[gallerize]` that you can use to add the images from your template automatically to the lightbox, however, it will use the same image for the thumbnail. check [auto-detect example](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-directive)
