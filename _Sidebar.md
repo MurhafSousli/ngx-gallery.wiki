@@ -12,7 +12,7 @@
 
 **[Advanced Usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Advanced-Usage)**
  
-* https://github.com/MurhafSousli/ngx-gallery/wiki/Custom-gallery-item-template
+* [Create custom template](https://github.com/MurhafSousli/ngx-gallery/wiki/Custom-gallery-item-template)
 
 **[Gallerize Directive](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-directive)**
 
