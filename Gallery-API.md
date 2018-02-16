@@ -6,7 +6,7 @@
 | **[gestures]**           | true          | Use touch events (require hammer.js)                    |
 | **[loop]**               | false         | loop for `next()` and `prev()` functions                |
 | **[panSensitivity]**     | 25            | Sliding sensitivity                                     |
-| **[slidingDirection]**   | `horizontal`  | Reset gallery to `horizontal` | `vertical`              |
+| **[slidingDirection]**   | `horizontal`  | Set sliding direction `horizontal` | `vertical`         |
 | **[zoomOut]**            | 0             | Zoom out of the main slider                             |
 | **[nav]**                | true          | Show navigation buttons                                 |
 | **[counter]**            | true          | Show counter                                            |
