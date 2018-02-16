@@ -6,7 +6,7 @@
 | **[gestures]**           | true          | Use touch events (require hammer.js)                    |
 | **[loop]**               | false         | loop for `next()` and `prev()` functions                |
 | **[panSensitivity]**     | 25            | Sliding sensitivity                                     |
-| **[slidingDirection]**   | `horizontal`  | Set sliding direction `horizontal` | `vertical`         |
+| **[slidingDirection]**   | `horizontal`  | Set sliding direction `horizontal`, `vertical`          |
 | **[zoomOut]**            | 0             | Zoom out of the main slider                             |
 | **[nav]**                | true          | Show navigation buttons                                 |
 | **[counter]**            | true          | Show counter                                            |
@@ -14,7 +14,7 @@
 | **[thumb]**              | true          | Show thumbnails navigation                              |
 | **[thumbWidth]**         | 120           | Thumbnail width                                         |
 | **[thumbHeight]**        | 90            | Thumbnail height                                        |
-| **[thumbPosition]**      | `top`         | Thumbnails position `top` | `left` | `right` | `bottom` |
+| **[thumbPosition]**      | `top`         | Thumbnails position `top`, `left`, `right`, `bottom`    |
 | **[disableThumb]**       | false         | Disable Thumbnails clicks                               |
 | **(indexChange)**        |               | Stream that emits when current index is changed         |
 | **(itemsChange)**        |               | Stream that emits when loaded items index is changed    |
