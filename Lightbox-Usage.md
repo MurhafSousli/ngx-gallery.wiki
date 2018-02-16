@@ -1,8 +1,10 @@
-To open a gallery in a lightbox, first, we need to create a new gallery reference using the [Gallery](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-API#gallery-service) service, then load the items into it and then we open it in the lightbox
+To open a gallery in a lightbox, first, we need to create a new gallery reference using the Gallery service, then load the items into it and then we open it in the lightbox
 
 #### 1. [Create gallery items](https://github.com/MurhafSousli/ngx-gallery/wiki/Create-gallery-items)
 
-#### 2. Load the items into the gallery
+#### 2. Create [GalleryRef](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-API/_edit#galleryref) instance from the [Gallery](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-API#gallery-service) service
+
+#### 2. Load the items into the created instance
 
 #### 3. Use the lightbox service to open the gallery
 
