@@ -61,7 +61,9 @@ export class AdvancedExampleComponent implements OnInit {
 }
 ```
 
-See [Advanced Example](http://localhost:4200/#/advanced).
+See [How to create custom component template](https://github.com/MurhafSousli/ngx-gallery/wiki/Custom-gallery-item-template)
+
+See [Advanced Example Demo](https://murhafsousli.github.io/ngx-gallery/#/advanced).
 
 
 ![image](https://user-images.githubusercontent.com/8130692/35766128-fe3accc0-08e2-11e8-98ba-3fcb07846b8d.png)
