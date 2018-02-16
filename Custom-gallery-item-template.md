@@ -1,7 +1,7 @@
 In this example will use the same basic image template but with a click event
 
 ```ts
-import { ChangeDetectionStrategy, Component, Input } from '@angular/core';
+import { ChangeDetectionStrategy, Component, Input, HostListener } from '@angular/core';
 import { GalleryItemComponent } from '@ngx-gallery/core';
 
 @Component({
@@ -29,7 +29,11 @@ import { GalleryItemComponent } from '@ngx-gallery/core';
 })
 export class CustomImageItemComponent implements GalleryItemComponent {
   loading: boolean;
+
+  // gallery item data
   @Input() data: any;
+
+  // Image click event
   @HostListener('click', ['$event']) onClick() {
      // do something
      this.myService.DoSomething();
