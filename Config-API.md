@@ -13,7 +13,7 @@
 | **thumb**              | true          | Show thumbnails navigation                              |
 | **thumbWidth**         | 120           | Thumbnail width                                         |
 | **thumbHeight**        | 90            | Thumbnail height                                        |
-| **thumbPosition**      | `top`         | Thumbnails position `top`, `left`, `right`, `bottom`    |
+| **thumbPosition**      | `bottom`      | Thumbnails position `top`, `left`, `right`, `bottom`    |
 | **disableThumb**       | false         | Disable Thumbnails clicks                               |
 
 ### Lightbox Config
