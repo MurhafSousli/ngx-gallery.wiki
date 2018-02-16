@@ -16,6 +16,8 @@
 
 **[Gallerize Directive](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-directive)**
 
+**[Gallery Accessibility](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-Accessibility)**
+
 **[Gallery API](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-API)**
 
 **[Config API](https://github.com/MurhafSousli/ngx-gallery/wiki/Config-API)**
