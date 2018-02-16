@@ -1,4 +1,4 @@
-### Way 1: Control the gallery directly from the template
+### Way 1: Access the gallery directly from the template
 
 ```ts
 import { Component, OnInit } from '@angular/core';
