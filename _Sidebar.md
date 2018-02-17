@@ -1,20 +1,24 @@
 **[Getting Started](https://github.com/MurhafSousli/ngx-gallery/wiki)**
 
-* [Core installation](https://github.com/MurhafSousli/ngx-gallery/wiki/Core)
+
+**Gallery**
+
+* [Gallery installation](https://github.com/MurhafSousli/ngx-gallery/wiki/Core)
+* [Basic usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Basic-Usage)
+* [Mixed content usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Mixed-Content-Usage)
+* [Advanced usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Advanced-Usage)
+  * [Create custom template](https://github.com/MurhafSousli/ngx-gallery/wiki/Custom-gallery-item-template)
+
+**Lightbox**
+
 * [Lightbox installation](https://github.com/MurhafSousli/ngx-gallery/wiki/Lightbox)
+* [Lightbox usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Lightbox-Usage)
+
+**Gallerize**
+
 * [Gallerize installation](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize)
+* [Gallerize usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-directive)
 
-**[Basic Usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Basic-Usage)**
-
-**[Mixed Content Usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Mixed-Content-Usage)**
-
-**[Lightbox Usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Lightbox-Usage)**
-
-**[Advanced Usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Advanced-Usage)**
- 
-* [Create custom template](https://github.com/MurhafSousli/ngx-gallery/wiki/Custom-gallery-item-template)
-
-**[Auto-detect Usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-directive)**
 
 **[Gallery Accessibility](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-Accessibility)**
 
