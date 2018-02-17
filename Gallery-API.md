@@ -56,6 +56,6 @@
 
 | Name                                  | Description                                            |
 | ------------------------------------- | ------------------------------------------------------ |
-| **setConfig(config: LightboxConfig)** | Set lightboxconfig                                     |
+| **setConfig(config: LightboxConfig)** | Set lightbox config                                     |
 | **open(index: number)**               | Open lightbox                                          |
 | **close()**                           | Close lightbox                                         |
