@@ -19,6 +19,7 @@
 * [Gallerize installation](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize)
 * [Gallerize usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-directive)
 
+**[Gallery Items](https://github.com/MurhafSousli/ngx-gallery/wiki/Create-gallery-items)**
 
 **[Gallery Accessibility](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-Accessibility)**
 
