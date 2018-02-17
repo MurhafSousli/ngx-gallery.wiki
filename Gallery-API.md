@@ -41,10 +41,10 @@
 | Name                                           | Description                                            |
 | ---------------------------------------------- | ------------------------------------------------------ |
 | **setConfig(config: GalleryConfig)**           | Set gallery config                                     |
-| **load(items: GalleryItem[])**                 | Load new items and reset the state                     |
-| **add(item: GalleryItem, active?: boolean)**   | Add new item to the gallery                            |
-| **remove(index: number)**                      | Remove existing item by index                          |
-| **set(index: number)**                         | Set active item                                        |
+| **load(items)**                                | Load new items and reset the state                     |
+| **add(item, active?)**                         | Add new item to the gallery                            |
+| **remove(index)**                              | Remove existing item by index                          |
+| **set(index)**                                 | Set active item                                        |
 | **next()**                                     | Set next item                                          |
 | **prev()**                                     | Set prev item                                          |
 | **reset()**                                    | Reset gallery to initial state                         |
