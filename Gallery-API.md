@@ -38,20 +38,6 @@
 
 ### GalleryRef
 
-
-  load(items: GalleryItem[]) {
-    this.galleryRef.load(items);
-  }
-
-  addItem(item: GalleryItem, active?: boolean) {
-    this.galleryRef.addItem(item, active);
-  }
-
-  removeItem(i: number) {
-    this.galleryRef.removeItem(i);
-  }
-
-
 | Name                                           | Description                                            |
 | ---------------------------------------------- | ------------------------------------------------------ |
 | **setConfig(config: GalleryConfig)**           | Set gallery config                                     |
