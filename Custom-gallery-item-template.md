@@ -1,4 +1,14 @@
-In this example will use the same basic image template but with a click event
+The gallery item consists of 2 component and a data property that looks like this
+
+```ts
+Interface GalleryItem {
+  component: Component<T>;
+  thumbComponent: Component<T>;
+  data: any;
+}
+```
+
+In this example will use a custom component that is very similar to the default image template but with a click event
 
 ```ts
 import { ChangeDetectionStrategy, Component, Input, HostListener } from '@angular/core';
