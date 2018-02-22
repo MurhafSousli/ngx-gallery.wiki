@@ -19,9 +19,9 @@ const galleryItem: GalleryItem = {
    component: CustomImageItem,
    thumbComponent: CustomThumbnailComponent,
    data: {
-    src: '',
-    thumbSrc: '',
-    // any other properties you would like to add
+     src: '',
+     thumbSrc: '',
+     // any other properties you would like to add
    }
 }
 ```
