@@ -10,6 +10,7 @@ Interface GalleryItem {
 
 In this example will use a custom component that is very similar to the default image template but with a click event
 
+### 1. Create your custom component
 ```ts
 import { ChangeDetectionStrategy, Component, Input, HostListener } from '@angular/core';
 import { GalleryItemComponent } from '@ngx-gallery/core';
@@ -52,6 +53,7 @@ export class CustomImageItemComponent implements GalleryItemComponent {
   }
 }
 ```
+### 2. Add it to the `entryComponents` and `declarations` in your module
 
 in parent module, add it to `declarations` and `entryComponents`
 
@@ -73,7 +75,7 @@ import { CustomImageItemComponent } from 'PATH_TO_CUSTOM_COMPONENT';
 export class ParentModule { }
 ```
 
-Create `CustomImageItem` class to ease the creation of your custom gallery item
+### 3. Create `CustomImageItem` class to ease the creation of your custom gallery items (Optional)
 
 ```ts
 import { GalleryItem } from '@ngx-gallery/core';
@@ -92,6 +94,7 @@ export class CustomImageItem implements GalleryItem {
   }
 }
 ```
+### 4. Create new items using your new custom component
 
 Now in your parent component, you can use it like
 
