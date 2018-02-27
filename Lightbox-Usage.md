@@ -44,5 +44,28 @@ See [Lightbox Example](https://murhafsousli.github.io/ngx-gallery/#/lightbox), [
 
 ![image](https://user-images.githubusercontent.com/8130692/35766108-8c9c9846-08e2-11e8-9c01-6b3ac30cb064.png)
 
+### For fullscreen mode
+
+By default fullscreen is obtained on small screen (mobile) but now you can set it as default for all screen sizes
+
+Example:
+
+```ts
+GalleryModule.forRoot()
+LightboxModule.forRoot({
+  panelClass: 'fullscreen'
+})
+```
+
+Or straight within the open function
+
+```ts
+openLightbox() {
+  this.lightbox.open(0, 'lightbox', {
+    panelClass: 'fullscreen'
+  });
+}
+```
+
 
 Moreover, There is a directive `[gallerize]` that you can use to add the images from your template automatically to the lightbox, however, it will use the same image for the thumbnail. check [auto-detect example](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-directive)
