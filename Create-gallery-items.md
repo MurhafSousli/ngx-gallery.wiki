@@ -1,9 +1,9 @@
 There are 4 predefined templates to create gallery items
 
-* ImageItem(src: string, thumbSrc: string)
-* VideoItem(src: string, thumbSrc: string)
-* IframeItem(src: string)
-* YoutubeItem(videoId: string)
+* **ImageItem**(src: string, thumbSrc: string)
+* **VideoItem**(src: string, thumbSrc: string)
+* **IframeItem**(src: string)
+* **YoutubeItem**(videoId: string)
 
 **example:**
 ```
