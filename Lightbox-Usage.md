@@ -20,7 +20,7 @@ import { Lightbox } from '@ngx-gallery/lightbox';
     <div class="grid">
       <div class="grid-item" 
            *ngFor="let item of items; let i = index" 
-           (click)="lightbox.open(i)">
+           (click)="openLightbox(i)">
         <img [src]="item.data.thumbnail">
       </div>
     </div>
@@ -34,6 +34,10 @@ export class AppComponent implements OnInit {
 
   ngOnInit() {
     this.gallery.ref('lightbox').load(items);
+  }
+
+  openLightbox(index: number) {
+    this.lightbox.open(index, 'lightbox');
   }
 }
 ```
