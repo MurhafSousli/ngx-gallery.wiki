@@ -34,4 +34,4 @@ import { GalleryLightbox } from  '@ngx-gallery/lightbox';
 @import '~@ngx-gallery/core/styles/lightbox';
 ```
 
-#### 3. Load items into the gallery, check the [Lightbox Usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Lightbox-Usage) or see it in action in the [Lightbox Example](https://murhafsousli.github.io/ngx-gallery/#/advanced).
+#### 3. Pass the gallery reference id to the lightbox service to open, check the [Lightbox Usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Lightbox-Usage) or see it in action in the [Lightbox Example](https://murhafsousli.github.io/ngx-gallery/#/advanced).
