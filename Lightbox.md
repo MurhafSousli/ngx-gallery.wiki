@@ -34,4 +34,4 @@ import { GalleryLightbox } from  '@ngx-gallery/lightbox';
 @import '~@ngx-gallery/core/styles/lightbox';
 ```
 
-#### 3. Load items into the gallery, See [Lightbox Example](https://murhafsousli.github.io/ng-gallery/#/advanced).
+#### 3. Load items into the gallery, See [Lightbox Example](https://murhafsousli.github.io/ngx-gallery/#/advanced).
