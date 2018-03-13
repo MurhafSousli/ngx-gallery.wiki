@@ -1,4 +1,4 @@
-To open a gallery in a lightbox, first, we need to create a new gallery reference using the Gallery service, then load the items into it and then we open it in the lightbox
+In order to open the lightbox, a gallery reference should be created and loaded with images.
 
 #### 1. [Create gallery items](https://github.com/MurhafSousli/ngx-gallery/wiki/Create-gallery-items)
 
@@ -46,7 +46,7 @@ See [Lightbox Example](https://murhafsousli.github.io/ngx-gallery/#/lightbox), [
 
 ### For fullscreen mode
 
-By default fullscreen is obtained on small screen (mobile) but now you can set it as default for all screen sizes
+By default fullscreen is obtained on small size screen (mobile) but you can set it as default for all screen sizes
 
 Example:
 
