@@ -52,7 +52,7 @@ export class AppComponent implements OnInit {
 ```
 
 - More detailed documentation on [gallery items](https://github.com/MurhafSousli/ngx-gallery/wiki/Create-gallery-items)
-- A full list of gallery component inputs in [Gallery API](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-API)
+- A full list of gallery component inputs can be found in [Gallery API](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-API)
 - [Basic Example Demo](https://murhafsousli.github.io/ngx-gallery/#/basic).
 
 ### Set gallery config
@@ -78,7 +78,7 @@ GalleryModule.forRoot({
 })
 ```
 
-- A full list of gallery service configuration in [Config API](https://github.com/MurhafSousli/ngx-gallery/wiki/Config-API)
+- A full list of gallery config can be found in [Config API](https://github.com/MurhafSousli/ngx-gallery/wiki/Config-API)
 
 **Notes:**
 
