@@ -1,4 +1,4 @@
-The gallery item consists of 2 component and a data property that looks like this
+Each gallery item consists of 2 component and a data property that looks like this
 
 ```ts
 Interface GalleryItem {
@@ -8,9 +8,9 @@ Interface GalleryItem {
 }
 ```
 
-In this example will use a custom component that is very similar to the default image template but with a click event
+In this example will use a custom component that is very similar to the default image template but has a click event
 
-### 1. Create your custom component
+### 1. Create a custom component
 ```ts
 import { ChangeDetectionStrategy, Component, Input, HostListener } from '@angular/core';
 import { GalleryItemComponent } from '@ngx-gallery/core';
@@ -53,7 +53,7 @@ export class CustomImageItemComponent implements GalleryItemComponent {
   }
 }
 ```
-### 2. Add it to the `entryComponents` and `declarations` in your module
+### 2. Add it to the `entryComponents` and `declarations` in the parent module
 
 in parent module, add it to `declarations` and `entryComponents`
 
