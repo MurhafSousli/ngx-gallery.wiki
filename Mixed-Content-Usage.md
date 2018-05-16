@@ -18,9 +18,9 @@ export class AppComponent implements OnInit {
     const switchItem = (item) => {
       switch (item.type) {
         case 'image':
-          return new ImageItem(item.src, item.thumbSrc);
+          return new ImageItem(item.src, item.thumb);
         case 'video':
-          return new VideoItem(item.src, item.thumbSrc);
+          return new VideoItem(item.src, item.thumb);
         case 'youtube':
           return new YoutubeItem(item.src);
       }
