@@ -28,15 +28,18 @@ import { Lightbox } from '@ngx-gallery/lightbox';
 })
 export class AppComponent implements OnInit {
 
+  // Array of the gallery items
   items: GalleryItem[];
 
   constructor(public lightbox: Lightbox, public gallery: Gallery) { }
 
   ngOnInit() {
+    // loads items into a gallery instance named 'lightbox'
     this.gallery.ref('lightbox').load(items);
   }
 
   openLightbox(index: number) {
+    // opens the gallery instance into the lightbox 'lightbox'
     this.lightbox.open(index, 'lightbox');
   }
 }
