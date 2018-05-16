@@ -37,12 +37,12 @@ items = [
   {
     type: 'image',
     src: 'assets/img/img1.jpg',
-    thumbSrc: 'assets/img/thumb/img1.jpg'
+    thumb: 'assets/img/thumb/img1.jpg'
   },
   {
     type: 'video',
     src:  'http://clips.vorwaerts-gmbh.de/big_buck_bunny.mp4',
-    thumbSrc: 'assets/img1.jpg'
+    thumb: 'assets/img1.jpg'
   },
   {
     type: 'youtube',
