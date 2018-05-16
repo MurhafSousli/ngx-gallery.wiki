@@ -87,10 +87,7 @@ export class CustomImageItem implements GalleryItem {
   public data: any;
 
   constructor(src: string, thumb?: string) {
-    this.data = {
-      src: src,
-      thumbSrc: thumb
-    };
+    this.data = { src, thumb };
   }
 }
 ```
