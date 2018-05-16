@@ -1,13 +1,13 @@
 There are 4 predefined templates to create gallery items
 
-* **ImageItem**(src: string, thumbSrc: string)
-* **VideoItem**(src: string, thumbSrc: string)
+* **ImageItem**(src: string, thumb?: string)
+* **VideoItem**(src: string, thumb?: string, poster?: string)
 * **IframeItem**(src: string)
 * **YoutubeItem**(videoId: string)
 
 **example:**
 ```
-const galleryItem: GalleryItem = new ImageItem(src, thumbSrc);
+const galleryItem: GalleryItem = new ImageItem(src, thumb);
 ```
 
 For custom template, you can define yours see [how to create custom template](https://github.com/MurhafSousli/ngx-gallery/wiki/Custom-gallery-item-template)
@@ -20,7 +20,7 @@ const galleryItem: GalleryItem = {
    thumbComponent: CustomThumbnailComponent,
    data: {
      src: '',
-     thumbSrc: '',
+     thumb: '',
      // any other properties you would like to add
    }
 }
