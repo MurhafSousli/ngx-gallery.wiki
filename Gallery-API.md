@@ -51,11 +51,3 @@
 | **initialized()**                              | Stream that emits when gallery is initialized/reset    |
 | **indexChanged()**                             | Stream that emits when current index is changed        |
 | **itemsChanged()**                             | Stream that emits when loaded items index is changed   |
-
-## Lightbox Service
-
-| Name                                  | Description                                            |
-| ------------------------------------- | ------------------------------------------------------ |
-| **setConfig(config: LightboxConfig)** | Set lightbox config                                     |
-| **open(index: number)**               | Open lightbox                                          |
-| **close()**                           | Close lightbox                                         |
