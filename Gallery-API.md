@@ -32,7 +32,6 @@
 | --------------------------- | ------------------------------------------------------ |
 | **ref(id?)**                | Get `GalleryRef` by id                                 |
 | **resetAll()**              | Reset all gallery instances                            |
-| **resetAll()**              | Reset all gallery instances                            |
 | **destroy(id?)**            | Destroy gallery instance by Id                         |
 | **destroyAll()**            | Destroy all galleries instances                        |
 
