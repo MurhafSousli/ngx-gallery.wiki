@@ -2,7 +2,8 @@ The gallery supports the ability for items and thumbnails to extend their templa
 
 Use `[itemTemplate]` for items and `[thumbTemplate]` for thumbnails.
 
-Passing in data to a custom template
+### Passing in data to a custom template
+
 When using a custom template, additional context data can be used to render the data as needed.
 
 Available data:`let-index="index"`, `let-type="type"`, `let-data="data"` and `let-currIndex="currIndex"`
