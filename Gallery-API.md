@@ -30,11 +30,32 @@
 | **addVideo(data, active?)**   |               | Add a video item to the gallery                                     |
 | **addYoutube(data, active?)** |               | Add a youtube item to the gallery                                   |
 | **addIframe(data, active?)**  |               | Add an iframe item to the gallery                                   |
-| **remove(index)**             |               | Remove existing item by index                                       |
+| **remove(index)**             |               | Remove an existing item by index                                    |
 | **set(index: number)**        |               | Set active item                                                     |
 | **next()**                    |               | Set next item                                                       |
 | **prev()**                    |               | Set prev item                                                       |
 | **reset()**                   |               | Reset gallery to initial state                                      |
+
+### GalleryRef
+
+| Name                                           | Description                                            |
+| ---------------------------------------------- | ------------------------------------------------------ |
+| **setConfig(config: GalleryConfig)**           | Set gallery config                                     |
+| **load(items)**                                | Load new items and reset the state                     |
+| **add(item, active?)**                         | Add a new item to the gallery                          |
+| **addImage(data, active?)**                    | Add an image item to the gallery                       |
+| **addVideo(data, active?)**                    | Add a video item to the gallery                        |
+| **addYoutube(data, active?)**                  | Add a youtube item to the gallery                      |
+| **addIframe(data, active?)**                   | Add an iframe item to the gallery                      |
+| **remove(index)**                              | Remove an existing item by index                       |
+| **set(index)**                                 | Set active item                                        |
+| **next()**                                     | Set next item                                          |
+| **prev()**                                     | Set prev item                                          |
+| **reset()**                                    | Reset gallery to initial state                         |
+| **initialized()**                              | Stream that emits when gallery is initialized/reset    |
+| **indexChanged()**                             | Stream that emits when current index is changed        |
+| **itemsChanged()**                             | Stream that emits when loaded items index is changed   |
+
 
 ### Gallery Service
 
@@ -44,19 +65,3 @@
 | **resetAll()**              | Reset all gallery instances                            |
 | **destroy(id?)**            | Destroy gallery instance by Id                         |
 | **destroyAll()**            | Destroy all galleries instances                        |
-
-### GalleryRef
-
-| Name                                           | Description                                            |
-| ---------------------------------------------- | ------------------------------------------------------ |
-| **setConfig(config: GalleryConfig)**           | Set gallery config                                     |
-| **load(items)**                                | Load new items and reset the state                     |
-| **add(item, active?)**                         | Add new item to the gallery                            |
-| **remove(index)**                              | Remove existing item by index                          |
-| **set(index)**                                 | Set active item                                        |
-| **next()**                                     | Set next item                                          |
-| **prev()**                                     | Set prev item                                          |
-| **reset()**                                    | Reset gallery to initial state                         |
-| **initialized()**                              | Stream that emits when gallery is initialized/reset    |
-| **indexChanged()**                             | Stream that emits when current index is changed        |
-| **itemsChanged()**                             | Stream that emits when loaded items index is changed   |
