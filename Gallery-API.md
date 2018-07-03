@@ -1,30 +1,39 @@
 ### Gallery Component
 
-| Name                       | Default       | Description                                             |
-| -------------------------- |-------------- | ------------------------------------------------------- |
-| **[items]**                | null          | Load items array `GalleryItem[]`                        |
-| **[gestures]**             | true          | Use touch events (require hammer.js)                    |
-| **[loop]**                 | false         | loop for `next()` and `prev()` functions                |
-| **[panSensitivity]**       | 25            | Sliding sensitivity                                     |
-| **[slidingDirection]**     | `horizontal`  | Set sliding direction `horizontal`, `vertical`          |
-| **[zoomOut]**              | 0             | Zoom out of the main slider                             |
-| **[nav]**                  | true          | Show navigation buttons                                 |
-| **[counter]**              | true          | Show counter                                            |
-| **[dots]**                 | false         | Show dots navigation                                    |
-| **[thumb]**                | true          | Show thumbnails navigation                              |
-| **[thumbWidth]**           | 120           | Thumbnail width                                         |
-| **[thumbHeight]**          | 90            | Thumbnail height                                        |
-| **[thumbPosition]**        | `bottom`      | Thumbnails position `top`, `left`, `right`, `bottom`    |
-| **[disableThumb]**         | false         | Disable Thumbnails clicks                               |
-| **(indexChange)**          |               | Stream that emits when current index is changed         |
-| **(itemsChange)**          |               | Stream that emits when loaded items index is changed    |
-| **load(items)**            |               | Load new items and reset the state                      |
-| **add(item, active?)**     |               | Add new item to the gallery                             |
-| **remove(index)**          |               | Remove existing item by index                           |
-| **set(index: number)**     |               | Set active item                                         |
-| **next()**                 |               | Set next item                                           |
-| **prev()**                 |               | Set prev item                                           |
-| **reset()**                |               | Reset gallery to initial state                          |
+| Name                          | Default       | Description                                                         |
+| ----------------------------- |-------------- | ------------------------------------------------------------------- |
+| **[items]**                   | null          | Load items array `GalleryItem[]`                                    |
+| **[loadingStrategy]**         | `default`     | Set how items should load the items `default`, `lazy` and `preload` |
+| **[slidingDirection]**        | `horizontal`  | Set sliding direction `horizontal`, `vertical`                      |
+| **[itemTemplate]**            | null          | Custom item template                                                |
+| **[thumbTemplate]**           | null          | Custom thumbnail template                                           |
+| **[gestures]**                | true          | Use touch events (requires hammer.js)                               |
+| **[loop]**                    | false         | loop for `next()` and `prev()` functions                            |
+| **[panSensitivity]**          | 25            | Sliding sensitivity                                                 |
+| **[zoomOut]**                 | 0             | Zoom out of the main slider                                         |
+| **[nav]**                     | true          | Show navigation buttons                                             |
+| **[counter]**                 | true          | Show counter                                                        |
+| **[dots]**                    | false         | Show dots navigation                                                |
+| **[thumb]**                   | true          | Show thumbnails navigation                                          |
+| **[thumbWidth]**              | 120           | Thumbnail width                                                     |
+| **[thumbHeight]**             | 90            | Thumbnail height                                                    |
+| **[thumbPosition]**           | `bottom`      | Thumbnails position `top`, `left`, `right`, `bottom`                |
+| **[disableThumb]**            | false         | Disable Thumbnails clicks                                           |
+| **(indexChange)**             |               | Stream that emits when current index changes                        |
+| **(itemsChange)**             |               | Stream that emits when items change                                 |
+| **(itemClick)**               |               | Stream that emits when an item is clicked                           |
+| **(thumbClick)**              |               | Stream that emits when an thumbnail is clicked                      |
+| **load(items)**               |               | Load new items and reset the state                                  |
+| **add(item, active?)**        |               | Add a new item to the gallery                                       |
+| **addImage(data, active?)**   |               | Add an image item to the gallery                                    |
+| **addVideo(data, active?)**   |               | Add a video item to the gallery                                     |
+| **addYoutube(data, active?)** |               | Add a youtube item to the gallery                                   |
+| **addIframe(data, active?)**  |               | Add an iframe item to the gallery                                   |
+| **remove(index)**             |               | Remove existing item by index                                       |
+| **set(index: number)**        |               | Set active item                                                     |
+| **next()**                    |               | Set next item                                                       |
+| **prev()**                    |               | Set prev item                                                       |
+| **reset()**                   |               | Reset gallery to initial state                                      |
 
 ### Gallery Service
 
