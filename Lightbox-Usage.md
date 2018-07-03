@@ -1,3 +1,5 @@
+![image](https://user-images.githubusercontent.com/8130692/42197362-16de0544-7e8b-11e8-91d4-5aec78edb321.png)
+
 In order to open the lightbox, a gallery reference should be created and loaded with images.
 
 #### 1. [Create gallery items](https://github.com/MurhafSousli/ngx-gallery/wiki/Create-gallery-items)
@@ -19,37 +21,28 @@ import { Lightbox } from '@ngx-gallery/lightbox';
   template: `
     <div class="grid">
       <div class="grid-item" 
-           *ngFor="let item of items; let i = index" 
-           (click)="openLightbox(i)">
+           *ngFor="let item of items; let i = index"
+           (click)="lightbox.open(i)">
+
         <img [src]="item.data.thumbnail">
+
       </div>
     </div>
   `
 })
 export class AppComponent implements OnInit {
 
-  // Array of the gallery items
   items: GalleryItem[];
 
-  constructor(public lightbox: Lightbox, public gallery: Gallery) { }
+  constructor(public gallery: Gallery, public lightbox: Lightbox) { }
 
   ngOnInit() {
-    // loads items into a gallery instance named 'lightbox'
     this.gallery.ref('lightbox').load(items);
-  }
-
-  openLightbox(index: number) {
-    // opens the gallery instance into the lightbox 'lightbox'
-    this.lightbox.open(index, 'lightbox');
   }
 }
 ```
 
 See [Lightbox Example](https://murhafsousli.github.io/ngx-gallery/#/lightbox), [Stackblitz](https://stackblitz.com/edit/ngx-gallery?file=app%2Fapp.component.ts)
-
-**Lightbox screenshot:**
-
-![image](https://user-images.githubusercontent.com/8130692/35766108-8c9c9846-08e2-11e8-9c01-6b3ac30cb064.png)
 
 ### For fullscreen mode
 
