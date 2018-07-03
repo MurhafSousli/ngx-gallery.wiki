@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">Angular Gallery v2.x.x </h1>
 
-<p align="center">Simplifies the process of creating beautiful image gallery for the web and mobile devices.</p>
+<p align="center">Simplifies the process of creating a beautiful image gallery for the web and mobile devices.</p>
 
 
 [![npm](https://img.shields.io/badge/demo-online-ed1c46.svg)](https://murhafsousli.github.io/ngx-gallery/)
@@ -18,8 +18,7 @@ This library consists of 3 packages:
 
 * **@ngx-gallery/core:** provides gallery component and service.
 * **@ngx-gallery/lightbox:** provides a lightbox service that opens the gallery in an overlay.
-* **@ngx-gallery/gallerize:** provides `[gallerize]` directive that automatically hooks img elements to the lightbox.
-
+* **@ngx-gallery/gallerize:** provides `[gallerize]` directive that automatically add images to the lightbox.
 ## Features
 
 * Easy to use
