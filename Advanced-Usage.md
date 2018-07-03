@@ -1,3 +1,5 @@
+![image](https://user-images.githubusercontent.com/8130692/42195915-ef65cdfa-7e83-11e8-8e06-700126f4b11c.png)
+
 The gallery supports the ability for items and thumbnails to extend their templates. To do so, you have to define your custom template, then the content can be provided as an `<ng-template>`
 
 Use `[itemTemplate]` for items and `[thumbTemplate]` for thumbnails.
