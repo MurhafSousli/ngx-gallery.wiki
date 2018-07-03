@@ -1,6 +1,9 @@
+If you want to change gallery's style on small screens, such as thumbnail position or size, A good solution is to use [Angular Flex-layout](https://github.com/angular/flex-layout).
+
+**Example:**
 
 ```ts
-import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { Component } from '@angular/core';
 import { MediaChange, ObservableMedia } from '@angular/flex-layout';
 import { GalleryItem, GalleryConfig, ThumbnailPosition } from '@ngx-gallery/core';
 import { Observable } from 'rxjs';
@@ -14,8 +17,7 @@ import { map } from 'rxjs/operators';
                [thumbWidth]="config.thumbWidth"
                [thumbHeight]="config.thumbHeight"
                [thumbPosition]="config.thumbPosition"></gallery>
-  `,
-  changeDetection: ChangeDetectionStrategy.OnPush
+  `
 })
 export class GalleryExampleComponent {
 
