@@ -23,7 +23,7 @@
 | **(indexChange)**             |               | Stream that emits when current index changes                        |
 | **(itemsChange)**             |               | Stream that emits when items change                                 |
 | **(itemClick)**               |               | Stream that emits when an item is clicked                           |
-| **(thumbClick)**              |               | Stream that emits when an thumbnail is clicked                      |
+| **(thumbClick)**              |               | Stream that emits when a thumbnail is clicked                       |
 | **load(items)**               |               | Load new items and reset the state                                  |
 | **add(item, active?)**        |               | Add a new item to the gallery                                       |
 | **addImage(data, active?)**   |               | Add an image item to the gallery                                    |
@@ -52,9 +52,14 @@
 | **next()**                                     | Set next item                                          |
 | **prev()**                                     | Set prev item                                          |
 | **reset()**                                    | Reset gallery to initial state                         |
-| **initialized()**                              | Stream that emits when gallery is initialized/reset    |
-| **indexChanged()**                             | Stream that emits when current index is changed        |
-| **itemsChanged()**                             | Stream that emits when loaded items index is changed   |
+| **state$**                                     | Stream that emits when gallery state changes           |
+| **config$**                                    | Stream that emits when gallery config changes          |
+| **initialized**                                | Stream that emits when gallery is initialized/reset    |
+| **initialized**                                | Stream that emits when gallery is initialized/reset    |
+| **indexChanged**                               | Stream that emits when current index is changed        |
+| **itemsChanged**                               | Stream that emits when loaded items index is changed   |
+| **itemClick**                                  | Stream that emits when an item is clicked              |
+| **thumbClick**                                 | Stream that emits when a thumbnail is clicked          |
 
 
 ### Gallery Service
@@ -62,6 +67,7 @@
 | Name                        | Description                                            |
 | --------------------------- | ------------------------------------------------------ |
 | **ref(id?)**                | Get `GalleryRef` by id                                 |
+| **hasRef(id?)**             | Check if a reference exists                            |
 | **resetAll()**              | Reset all gallery instances                            |
 | **destroy(id?)**            | Destroy gallery instance by Id                         |
 | **destroyAll()**            | Destroy all galleries instances                        |
