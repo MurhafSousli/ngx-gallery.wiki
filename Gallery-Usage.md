@@ -161,9 +161,3 @@ GalleryModule.forRoot({
 
 - A full list of gallery config can be found in [Config API](https://github.com/MurhafSousli/ngx-gallery/wiki/Config-API)
 
-**Notes:**
-
-- The gallery must have a height
-- By default, gallery ref is `root`, if you want to use multiple galleries then give each one a unique id
-
-
