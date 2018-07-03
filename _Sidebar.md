@@ -19,13 +19,13 @@
 
 - **APIs**
 
-  * **[Gallery API](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-API)**
+  * [Gallery API](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-API)
 
-  * **[Lightbox API](https://github.com/MurhafSousli/ngx-gallery/wiki/Lightbox-API)**
+  * [Lightbox API](https://github.com/MurhafSousli/ngx-gallery/wiki/Lightbox-API)
 
-  * **[Config API](https://github.com/MurhafSousli/ngx-gallery/wiki/Config-API)**
+  * [Config API](https://github.com/MurhafSousli/ngx-gallery/wiki/Config-API)
 
 - **Others**
 
-  * **[Gallery Items](https://github.com/MurhafSousli/ngx-gallery/wiki/Create-gallery-items)**
-  * **[Gallery Accessibility](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-Accessibility)**
+  * [Gallery Items](https://github.com/MurhafSousli/ngx-gallery/wiki/Create-gallery-items)
+  * [Gallery Accessibility](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-Accessibility)
