@@ -10,7 +10,9 @@ Available data:`let-index="index"`, `let-type="type"`, `let-data="data"` and `le
 **Template**
 
 ```html
-<gallery id="mixedExample" [thumbTemplate]="thumbTemplate" [itemTemplate]="itemTemplate"></gallery>
+<gallery id="mixedExample" 
+         [thumbTemplate]="thumbTemplate"
+         [itemTemplate]="itemTemplate"></gallery>
 
 <!-- Add custom template to thumbnails -->
 
@@ -30,7 +32,9 @@ Available data:`let-index="index"`, `let-type="type"`, `let-data="data"` and `le
              let-type="type"
              let-data="data"
              let-currIndex="currIndex">
-  <span *ngIf="type === 'image' && index === currIndex" [@slideAnimation] class="item-text">
+  <span *ngIf="type === 'image' && index === currIndex" 
+        [@slideAnimation] 
+        class="item-text">
     {{data?.title}}
   </span>
 </ng-template>
