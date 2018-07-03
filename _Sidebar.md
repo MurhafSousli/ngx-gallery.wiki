@@ -20,9 +20,7 @@
 - **APIs**
 
   * [Gallery API](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-API)
-
   * [Lightbox API](https://github.com/MurhafSousli/ngx-gallery/wiki/Lightbox-API)
-
   * [Config API](https://github.com/MurhafSousli/ngx-gallery/wiki/Config-API)
 
 - **Others**
