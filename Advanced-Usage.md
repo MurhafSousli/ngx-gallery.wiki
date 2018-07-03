@@ -1,69 +1,77 @@
-![image](https://user-images.githubusercontent.com/8130692/35766121-d44c4344-08e2-11e8-955a-8f33501a4073.png)
+The gallery supports the ability for items and thumbnails to extend their templates. To do so, you have to define your custom template, then the content can be provided as an `<ng-template>`
 
-```ts 
+Use `[itemTemplate]` for items and `[thumbTemplate]` for thumbnails.
+
+Passing in data to a custom template
+When using a custom template, additional context data can be used to render the data as needed.
+
+Available data:`let-index="index"`, `let-type="type"`, `let-data="data"` and `let-currIndex="currIndex"`
+
+**Template**
+
+```html
+<gallery id="mixedExample" [thumbTemplate]="thumbTemplate" [itemTemplate]="itemTemplate"></gallery>
+
+<!-- Add custom template to thumbnails -->
+
+<ng-template #thumbTemplate let-type="type">
+  <span *ngIf="type === 'youtube'" class="item-type">
+    <fa-icon [icon]="youtubeIcon" size="lg"></fa-icon>
+  </span>
+  <span *ngIf="type === 'video'" class="item-type">
+    <fa-icon [icon]="videoIcon" size="lg"></fa-icon>
+  </span>
+</ng-template>
+
+<!-- Add custom template to image items -->
+
+<ng-template #itemTemplate
+             let-index="index"
+             let-type="type"
+             let-data="data"
+             let-currIndex="currIndex">
+  <span *ngIf="type === 'image' && index === currIndex" [@slideAnimation] class="item-text">
+    {{data?.title}}
+  </span>
+</ng-template>
+```
+
+**Code**
+
+```ts
 import { Component, OnInit } from '@angular/core';
-import { GalleryItem } from '@ngx-gallery/core';
+import { Gallery, GalleryRef } from '@ngx-gallery/core';
 
-import { SlideOneComponent } from './steps/slide-one';
-import { SlideTwoComponent } from './steps/slide-two';
-import { SlideThreeComponent } from './steps/slide-three';
-import { TabComponent } from './steps/tab';
+@Component({...})
+export class AppComponent implements OnInit {
 
-@Component({
-  template: `
-    <gallery id="slides"
-             [items]="slides"
-             [gestures]="false"
-             [nav]="false"
-             [counter]="false"
-             [thumbPosition]="'top'"
-             [thumbWidth]="200"
-             [disableThumb]="true">
-    </gallery>
-  `
-})
+  galleryId = 'mixedExample';
 
-export class AdvancedExampleComponent implements OnInit {
-
-  slides: GalleryItem[];
+  constructor(private gallery: Gallery) { }
 
   ngOnInit() {
-    this.slides = [
-      {
-        component: SlideOneComponent,
-        thumbComponent: TabComponent,
-        data: {
-          index: 1,
-          title: 'Identity',
-          subtitle: 'Personal info!'
-        }
-      },
-      {
-        component: SlideTwoComponent,
-        thumbComponent: TabComponent,
-        data: {
-          index: 2,
-          title: 'Travel',
-          subtitle: 'Which Suits You Best?'
-        }
-      },
-      {
-        component: SlideThreeComponent,
-        thumbComponent: TabComponent,
-        data: {
-          index: 3,
-          title: 'Summary',
-          subtitle: 'Get lottery code!'
-        }
-      }
-    ];
+    const galleryRef: GalleryRef = this.gallery.ref(this.galleryId);
+
+    galleryRef.addImage({
+      src: 'IMAGE_URL',
+      thumb: '(OPTIONAL)IMAGE_THUMBNAIL_URL',
+      title: 'Some title'
+    });
+
+    galleryRef.addVideo({
+      src: 'VIDEO_URL',
+      thumb: '(OPTIONAL)VIDEO_THUMBNAIL_URL',
+      poster: '(OPTIONAL)VIDEO_POSTER_URL'
+    });
+
+    galleryRef.addYoutube({
+      src: 'VIDEO_ID'
+    });
+
+    galleryRef.addIframe({
+      src: 'IFRAME_URL',
+      thumb: '(OPTIONAL)IMAGE_THUMBNAIL_URL'
+    });
   }
 }
 ```
-
-See [How to create custom component template](https://github.com/MurhafSousli/ngx-gallery/wiki/Custom-gallery-item-template)
-
-See [Advanced Example Demo](https://murhafsousli.github.io/ngx-gallery/#/advanced).
-
-
-![image](https://user-images.githubusercontent.com/8130692/35766128-fe3accc0-08e2-11e8-98ba-3fcb07846b8d.png)
