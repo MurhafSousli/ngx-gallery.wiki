@@ -48,7 +48,17 @@ Gallery Module relies on HammerJS for gestures, make sure it is loaded into the 
 
 To install via npm, use the following command:
 
-`$ npm install --save hammer.js` or `$ yarn add hammer.js`
+**NPM**
+
+```bash
+npm install --save hammer.js
+```
+
+**YARN**
+
+```bash
+yarn add hammer.js
+```
 
 After installing, import it into your app's root module
 
