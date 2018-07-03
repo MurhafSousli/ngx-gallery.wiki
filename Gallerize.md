@@ -1,6 +1,6 @@
 ## Overview
 
-The `gallerize` directive is used to create lightbox gallery from image elements or gallery components.
+The directive `gallerize` is used to create lightbox gallery from image elements or gallery components.
 
 **Gallerize** has 2 modes:
 
