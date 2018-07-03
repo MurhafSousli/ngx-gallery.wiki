@@ -7,6 +7,7 @@
 | **[slidingDirection]**        | `horizontal`  | Set sliding direction `horizontal`, `vertical`                      |
 | **[itemTemplate]**            | null          | Custom item template                                                |
 | **[thumbTemplate]**           | null          | Custom thumbnail template                                           |
+| **[fluid]**                   | false         | Full screen width gallery                                           |
 | **[gestures]**                | true          | Use touch events (requires hammer.js)                               |
 | **[loop]**                    | false         | loop for `next()` and `prev()` functions                            |
 | **[panSensitivity]**          | 25            | Sliding sensitivity                                                 |
