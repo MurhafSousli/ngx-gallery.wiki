@@ -1,13 +1,25 @@
+## Overview
+
+The `gallerize` directive is used to create lightbox gallery from image elements or gallery components.
+
+**Gallerize** has 2 modes:
+
+ - If used on `HTMLElement`, it detects the images and hooks their clicks to the lightbox.
+ - If used on `<gallery>`, it hooks the images click to the lightbox.
 
 ## Installation
 
 **NPM**
 
-`$ npm install --save @ngx-gallery/core @ngx-gallery/lightbox @ngx-gallery/gallerize @angular/cdk`
+```bash
+npm install --save @ngx-gallery/core @ngx-gallery/lightbox @ngx-gallery/gallerize @angular/cdk
+```
 
 **YARN**
 
-`$ yarn add @ngx-gallery/core @ngx-gallery/lightbox @ngx-gallery/gallerize @angular/cdk`
+```bash
+yarn add @ngx-gallery/core @ngx-gallery/lightbox @ngx-gallery/gallerize @angular/cdk
+```
 
 ## Usage
 
@@ -38,11 +50,32 @@ import { GallerizeModule } from  '@ngx-gallery/gallerize';
 
 #### 3. Add `[gallerize]` on images container
 
+##### Auto-detect images
+
+There are use cases when images are received as HTML format, this directive takes the headache of fetching the src paths for you and connect them automatically to the lightbox.
+
 ```html
-<div class="grid" gallerize innerHtml="{{htmlThatHasImages}}"></div>
-<!-- OR -->
-<div class="grid" gallerize="galleryId" forClass="lightbox-img">
-  <img class="lightbox-img" *ngFor="let item of items" src="{{item.src}}">
+<div class="container" gallerize>
+  <img *ngFor="let srcPath of images" src="{{srcPath}}">
 </div>
 ```
+
+> By default, Gallerize will process all img elements, but you can limit that to elements with a specific selector.
+
+#### Selector example
+
+Detect background images of elements with selector `.gallery-img`
+
+```html
+<div class="container" gallerize selector=".gallery-img">
+  <div *ngFor="let srcPath of images" class="gallery-img" [style.backgroundImage]="'url(' + srcPath + ')'"></div>
+</div>
+```
+
+**Gallerize** is also compatible with the `<gallery>` component, if you want to trigger the lightbox on a gallery item's click, just add `gallerize` on your gallery component.
+
+```html
+<gallery gallerize [items]="cameraImages"></gallery>
+```
+
 See [Auto-detect Example](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-directive)
