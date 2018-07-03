@@ -20,6 +20,19 @@ This library consists of 3 packages:
 * **@ngx-gallery/lightbox:** provides a lightbox service that opens the gallery in an overlay.
 * **@ngx-gallery/gallerize:** provides `[gallerize]` directive that automatically hooks img elements to the lightbox.
 
+## Features
+
+* Easy to use
+* Massively customizable
+* Images, videos, and iframes
+* Thumbnails
+* Dots
+* Navigation
+* Auto-detect
+* LightboxMultiple instances support
+* Gestures support
+* Universal support
+
 ## Issues
 
 If you identify any errors in this module or have an idea for an improvement, please open an [issue](https://github.com/MurhafSousli/ng-gallery/issues).
