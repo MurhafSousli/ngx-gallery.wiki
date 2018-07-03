@@ -6,7 +6,7 @@ Use `[itemTemplate]` for items and `[thumbTemplate]` for thumbnails.
 
 When using a custom template, additional context data can be used to render the data as needed.
 
-Available data:`let-index="index"`, `let-type="type"`, `let-data="data"` and `let-currIndex="currIndex"`
+**Available data**: `let-index="index"`, `let-type="type"`, `let-data="data"` and `let-currIndex="currIndex"`
 
 **Template**
 
