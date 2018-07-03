@@ -3,11 +3,15 @@
 
 **NPM**
 
-`$ npm install --save @ngx-gallery/core`
+```bash
+npm install --save @ngx-gallery/core
+```
 
 **YARN**
 
-`$ yarn add @ngx-gallery/core`
+```bash
+yarn add @ngx-gallery/core
+```
 
 ## Usage
 
