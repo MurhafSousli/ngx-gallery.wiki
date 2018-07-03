@@ -1,54 +1,41 @@
-![image](https://user-images.githubusercontent.com/8130692/35766087-28db8df8-08e2-11e8-967c-385b96885dca.png)
+![image](https://user-images.githubusercontent.com/8130692/42193131-971c8b06-7e75-11e8-900d-9690b7ec6131.png)
 
 ```ts
 import { Component, OnInit } from '@angular/core';
-import { Gallery, GalleryRef, ImageItem, VideoItem, YoutubeItem } from '@ngx-gallery/core';
+import { Gallery, GalleryRef } from '@ngx-gallery/core';
 
-@Component({
-  template: '<gallery id="{{galleryId}}"></gallery>'
-})
+@Component({...})
 export class AppComponent implements OnInit {
 
-  galleryId = 'mixed';
-  galleryRef: GalleryRef = this.gallery.ref(this.galleryId);
+  galleryId = 'mixedExample';
 
   constructor(private gallery: Gallery) { }
 
   ngOnInit() {
-    const switchItem = (item) => {
-      switch (item.type) {
-        case 'image':
-          return new ImageItem(item.src, item.thumb);
-        case 'video':
-          return new VideoItem(item.src, item.thumb);
-        case 'youtube':
-          return new YoutubeItem(item.src);
-      }
-    };
-    items.map(item => this.galleryRef.addItem(switchItem(item));
+    const galleryRef: GalleryRef = this.gallery.ref(this.galleryId);
+
+    galleryRef.addImage({
+      src: 'IMAGE_URL',
+      thumb: '(OPTIONAL)IMAGE_THUMBNAIL_URL',
+      title: 'Some title'
+    });
+
+    galleryRef.addVideo({
+      src: 'VIDEO_URL',
+      thumb: '(OPTIONAL)VIDEO_THUMBNAIL_URL',
+      poster: '(OPTIONAL)VIDEO_POSTER_URL'
+    });
+
+    galleryRef.addYoutube({
+      src: 'VIDEO_ID'
+    });
+
+    galleryRef.addIframe({
+      src: 'IFRAME_URL',
+      thumb: '(OPTIONAL)IMAGE_THUMBNAIL_URL'
+    });
   }
 }
 ```
 
-Assume your data looks like this
-
-```ts
-items = [
-  {
-    type: 'image',
-    src: 'assets/img/img1.jpg',
-    thumb: 'assets/img/thumb/img1.jpg'
-  },
-  {
-    type: 'video',
-    src:  'http://clips.vorwaerts-gmbh.de/big_buck_bunny.mp4',
-    thumb: 'assets/img1.jpg'
-  },
-  {
-    type: 'youtube',
-    src: 'GlIzuTQGgzs'   // youtube video id
-  }
-];
-```
-
-See [Mixed Content Example](https://murhafsousli.github.io/ngx-gallery/#/mixed).
+See [Advanced Example Demo](https://murhafsousli.github.io/ngx-gallery/#/advanced).
