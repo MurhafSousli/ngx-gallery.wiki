@@ -28,7 +28,8 @@ This library consists of 3 packages:
 * Dots
 * Navigation
 * Auto-detect
-* LightboxMultiple instances support
+* Lightbox
+* Multiple instances support
 * Gestures support
 * Universal support
 
