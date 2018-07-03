@@ -4,7 +4,7 @@
 **NPM**
 
 ```bash
-npm install --save @ngx-gallery/core
+npm i -S @ngx-gallery/core
 ```
 
 **YARN**
@@ -51,7 +51,7 @@ To install via npm, use the following command:
 **NPM**
 
 ```bash
-npm install --save hammer.js
+npm i -S hammer.js
 ```
 
 **YARN**
