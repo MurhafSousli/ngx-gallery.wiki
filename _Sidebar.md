@@ -2,7 +2,7 @@
 
 - **Gallery**
 
-  * [Gallery installation](https://github.com/MurhafSousli/ngx-gallery/wiki/Core)
+  * [Gallery installation](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery)
   * [Basic usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-Usage)
   * [Mixed content usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Mixed-Content-Usage)
   * [Advanced usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Advanced-Usage)
