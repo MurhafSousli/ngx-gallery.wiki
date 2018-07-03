@@ -4,7 +4,7 @@
 **Gallery**
 
 * [Gallery installation](https://github.com/MurhafSousli/ngx-gallery/wiki/Core)
-* [Basic usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Basic-Usage)
+* [Basic usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery)
 * [Mixed content usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Mixed-Content-Usage)
 * [Advanced usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Advanced-Usage)
   * [Create custom template](https://github.com/MurhafSousli/ngx-gallery/wiki/Custom-gallery-item-template)
