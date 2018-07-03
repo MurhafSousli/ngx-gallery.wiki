@@ -13,7 +13,7 @@ import { map } from 'rxjs/operators';
   selector: 'gallery-example',
   template: `
       <gallery *ngIf="media$ | async; let config"
-               [items]="fruits$ | async"
+               [items]="images$ | async"
                [thumbWidth]="config.thumbWidth"
                [thumbHeight]="config.thumbHeight"
                [thumbPosition]="config.thumbPosition"></gallery>
