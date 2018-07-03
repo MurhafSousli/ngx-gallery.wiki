@@ -7,6 +7,7 @@
   * [Mixed content usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Mixed-Content-Usage)
   * [Advanced usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Advanced-Usage)
   * [Gallery API](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-API)
+  * [Responsiveness](https://github.com/MurhafSousli/ngx-gallery/wiki/Responsiveness)
 
 - **Lightbox**
 
