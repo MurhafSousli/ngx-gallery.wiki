@@ -3,7 +3,7 @@
 | Name                          | Default       | Description                                                         |
 | ----------------------------- |-------------- | ------------------------------------------------------------------- |
 | **[items]**                   | null          | Load items array `GalleryItem[]`                                    |
-| **[loadingStrategy]**         | `default`     | Set how items should load the items `default`, `lazy` and `preload` |
+| **[loadingStrategy]**         | `default`     | Set how items should load `default`, `lazy` and `preload`           |
 | **[slidingDirection]**        | `horizontal`  | Set sliding direction `horizontal`, `vertical`                      |
 | **[itemTemplate]**            | null          | Custom item template                                                |
 | **[thumbTemplate]**           | null          | Custom thumbnail template                                           |
