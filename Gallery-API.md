@@ -1,9 +1,9 @@
-[Gallery component API](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-API#gallery-component-api)
-[GalleryRef API](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-API#gallery-ref-api)
-[Gallery service API]()
-[Gallery Config API]()
+* [Gallery Component API](#gallery-component-api)
+* [GalleryRef API](#galleryref-api)
+* [Gallery Config API](#gallery-config-api)
+* [Gallery Service API](#gallery-service-api)
 
-### Gallery Component API
+## Gallery Component API
 
 Here is the list of inputs, outputs, and functions available in the `GalleryComponent`
 
@@ -43,7 +43,9 @@ Here is the list of inputs, outputs, and functions available in the `GalleryComp
 | **prev()**                    |               | Set prev item                                                       |
 | **reset()**                   |               | Reset gallery to initial state                                      |
 
-### GalleryRef
+## GalleryRef API
+
+Use the `GalleryRef` to access and control a gallery, useful for the lightbox mode
 
 | Name                                           | Description                                            |
 | ---------------------------------------------- | ------------------------------------------------------ |
@@ -68,7 +70,38 @@ Here is the list of inputs, outputs, and functions available in the `GalleryComp
 | **itemClick**                                  | Stream that emits when an item is clicked              |
 | **thumbClick**                                 | Stream that emits when a thumbnail is clicked          |
 
-### Gallery Service
+## Gallery Config API
+
+Here is the `GalleryConfig` interface which you can use to set the default config for all galleries.
+
+```ts
+GalleryModule.forRoot(config)
+```
+
+or for a specific gallery using the `GalleryRef`
+
+```
+galleryRef.setConfig(config)
+```
+
+| Name                   | Default       | Description                                               |
+| ---------------------- |-------------- | --------------------------------------------------------- |
+| **gestures**           | true          | Use touch events (require hammer.js)                      |
+| **loadingStrategy**    | `default`     | Set how items should load `default`, `lazy` and `preload` |
+| **slidingDirection**   | `horizontal`  | Set sliding direction `horizontal`, `vertical`            |
+| **fluid**              | false         | Full screen width gallery                                 |
+| **loop**               | false         | loop for `next()` and `prev()` functions                  |
+| **panSensitivity**     | 25            | Sliding sensitivity                                       |
+| **zoomOut**            | 0             | Zoom out of the main slider                               |
+| **counter**            | true          | Show counter                                              |
+| **dots**               | false         | Show dots navigation                                      |
+| **thumb**              | true          | Show thumbnails navigation                                |
+| **thumbWidth**         | 120           | Thumbnail width                                           |
+| **thumbHeight**        | 90            | Thumbnail height                                          |
+| **thumbPosition**      | `bottom`      | Thumbnails position `top`, `left`, `right`, `bottom`      |
+| **disableThumb**       | false         | Disable Thumbnails clicks                                 |
+
+## Gallery Service API
 
 | Name                        | Description                                            |
 | --------------------------- | ------------------------------------------------------ |
