@@ -1,16 +1,4 @@
 ![image](https://user-images.githubusercontent.com/8130692/42197362-16de0544-7e8b-11e8-91d4-5aec78edb321.png)
-
-In order to open the lightbox, a gallery reference should be created and loaded with images.
-
-#### 1. [Create gallery items](https://github.com/MurhafSousli/ngx-gallery/wiki/Create-gallery-items)
-
-#### 2. Get a [GalleryRef](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-API/_edit#galleryref) instance from the [Gallery](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-API#gallery-service) service
-
-#### 3. Load the items into that instance
-
-#### 4. Use the lightbox service to open the gallery
-
-**Example:**
  
 ```ts
 import { Component, OnInit } from '@angular/core';
