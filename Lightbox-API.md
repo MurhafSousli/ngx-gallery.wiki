@@ -7,3 +7,13 @@
 | **close()**                           | Close lightbox                                         |
 | **opened**                            | Stream that emits when lightbox is opened              |
 | **closed**                            | Stream that emits when lightbox is closed              |
+
+### Lightbox Config
+
+| Name                   | Default       | Description                                             |
+| ---------------------- |-------------- | ------------------------------------------------------- |
+| **backdropClass**      | `g-backdrop`  | Lightbox backdrop class                                 |
+| **panelClass**         | `g-overlay`   | Lightbox panel class                                    |
+| **hasBackdrop**        | true          | Lightbox hasBackdrop                                    |
+| **keyboardShortcuts**  | true          | Navigation keyboard shortcuts `right`, `left`, `escape` |
+| **closeIcon**          | svg data      | Set close icon, should be a svg data                    | 
