@@ -16,4 +16,4 @@
 | **panelClass**         | `g-overlay`   | Lightbox panel class                                    |
 | **hasBackdrop**        | true          | Lightbox hasBackdrop                                    |
 | **keyboardShortcuts**  | true          | Navigation keyboard shortcuts `right`, `left`, `escape` |
-| **closeIcon**          | svg data      | Set close icon, should be a svg data                    | 
+| **closeIcon**          | svg data      | Set the close button icon, should be a svg data         | 
