@@ -82,3 +82,5 @@ export class AppComponent implements OnInit {
   }
 }
 ```
+
+If you don't want to extend the image template and instead create a custom template from scratch, check this [stackblitz](https://stackblitz.com/edit/ngx-gallery-rkjs8y?file=src%2Fapp%2Fapp.component.ts)
