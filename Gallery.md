@@ -37,6 +37,7 @@ import { GalleryModule } from '@ngx-gallery/core';
 #### 3. Load items into the gallery
 
 - For basic usage, see [Gallery Example](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-Usage) | [Basic Example Demo](https://murhafsousli.github.io/ngx-gallery/#/gallery).
+- For adding mutliple items types (image, video, youtube, iframe), see [Mixed Content](https://github.com/MurhafSousli/ngx-gallery/wiki/Mixed-Content-Usage) | [Mixed Content Demo](https://murhafsousli.github.io/ngx-gallery/#/advanced)
 - For custom templates, see the [Advanced Example](https://github.com/MurhafSousli/ngx-gallery/wiki/Advanced-Usage) | [Advanced Example Demo](https://murhafsousli.github.io/ngx-gallery/#/advanced).
 
 ## Gesture Support (optional)
