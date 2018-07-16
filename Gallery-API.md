@@ -72,17 +72,24 @@ Use the `GalleryRef` to access and control a gallery, useful for the lightbox mo
 
 ## Gallery Config API
 
-Here is the `GalleryConfig` interface which you can use to set the default config for all galleries.
+You can use to set the default config for all galleries.
 
 ```ts
-GalleryModule.forRoot(config)
+GalleryModule.forRoot({
+  loop: true
+})
 ```
 
 or for a specific gallery using the `GalleryRef`
 
 ```
+const config: GalleryConfig = {
+  fluid: true
+};
 galleryRef.setConfig(config)
 ```
+
+Here are the available options in `GalleryConfig`
 
 | Name                   | Default       | Description                                               |
 | ---------------------- |-------------- | --------------------------------------------------------- |
