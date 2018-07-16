@@ -23,10 +23,12 @@ import { GalleryModule } from '@ngx-gallery/core';
 @NgModule({
  imports: [
     // ...
-    GalleryModule.forRoot(config?)
+    GalleryModule.forRoot()
  ]
 })
 ```
+
+`gallery.forRoot(config)` accepts an optional parameter for setting the default config, [learn more!](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-API#gallery-config-api)
 
 #### 2. Import gallery styles `src/styles.scss`
 
