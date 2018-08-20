@@ -33,7 +33,7 @@ import { GalleryModule } from '@ngx-gallery/core';
 #### 2. Import gallery styles `src/styles.scss`
 
 ```scss
-@import '~@ngx-gallery/core/styles/gallery';
+@import '~@ngx-gallery/core/styles/scss/gallery';
 ```
 
 #### 3. Load items into the gallery
