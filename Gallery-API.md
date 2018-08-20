@@ -45,8 +45,8 @@ Here is the list of inputs, outputs, and functions available in the `GalleryComp
 | **set(index: number)**        |               | Set active item                                                     |
 | **next()**                    |               | Set next item                                                       |
 | **prev()**                    |               | Set prev item                                                       |
-| **play(interval?)**           |               | Start slide show                                                    |
-| **stop()**                    |               | Stop slide show                                                     |
+| **play(interval?)**           |               | Start the slide show                                                |
+| **stop()**                    |               | Stop the slide show                                                 |
 | **reset()**                   |               | Reset gallery to initial state                                      |
 
 ## GalleryRef API
@@ -67,6 +67,8 @@ Use the `GalleryRef` to access and control a gallery, useful for the lightbox mo
 | **next()**                                     | Set next item                                          |
 | **prev()**                                     | Set prev item                                          |
 | **reset()**                                    | Reset gallery to initial state                         |
+| **play(interval?)**                            | Start the slide show                                   |
+| **stop()**                                     | Stop the slide show                                    |
 | **state$**                                     | Stream that emits when gallery state changes           |
 | **config$**                                    | Stream that emits when gallery config changes          |
 | **initialized**                                | Stream that emits when gallery is initialized/reset    |
