@@ -44,6 +44,8 @@ Here is the list of inputs, outputs, and functions available in the `GalleryComp
 | **set(index: number)**        |               | Set active item                                                     |
 | **next()**                    |               | Set next item                                                       |
 | **prev()**                    |               | Set prev item                                                       |
+| **play(interval?)**           |               | Start slide show                                                    |
+| **stop()**                    |               | Stop slide show                                                     |
 | **reset()**                   |               | Reset gallery to initial state                                      |
 
 ## GalleryRef API
