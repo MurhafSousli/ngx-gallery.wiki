@@ -93,7 +93,7 @@ or for a specific gallery using the `GalleryRef`
 
 ```
 const config: GalleryConfig = {
-  fluid: true
+  autoPlay: true
 };
 galleryRef.setConfig(config)
 ```
