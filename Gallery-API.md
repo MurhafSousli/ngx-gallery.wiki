@@ -17,7 +17,7 @@ Here is the list of inputs, outputs, and functions available in the `GalleryComp
 | **[itemTemplate]**            | null          | Custom item template                                                |
 | **[thumbTemplate]**           | null          | Custom thumbnail template                                           |
 | **[gestures]**                | true          | Use touch events (requires hammer.js)                               |
-| **[loop]**                    | false         | loop for `next()` and `prev()` functions                            |
+| **[loop]**                    | true          | loop for `next()` and `prev()` functions                            |
 | **[panSensitivity]**          | 25            | Sliding sensitivity                                                 |
 | **[zoomOut]**                 | 0             | Zoom out of the main slider                                         |
 | **[nav]**                     | true          | Show navigation buttons                                             |
