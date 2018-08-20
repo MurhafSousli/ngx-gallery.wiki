@@ -34,6 +34,7 @@ Here is the list of inputs, outputs, and functions available in the `GalleryComp
 | **(itemsChange)**             |               | Stream that emits when items change                                 |
 | **(itemClick)**               |               | Stream that emits when an item is clicked                           |
 | **(thumbClick)**              |               | Stream that emits when a thumbnail is clicked                       |
+| **(playingChange)**           |               | Stream that emits when playing the slide show changes               |
 | **load(items)**               |               | Load new items and reset the state                                  |
 | **add(item, active?)**        |               | Add a new item to the gallery                                       |
 | **addImage(data, active?)**   |               | Add an image item to the gallery                                    |
@@ -74,6 +75,7 @@ Use the `GalleryRef` to access and control a gallery, useful for the lightbox mo
 | **itemsChanged**                               | Stream that emits when loaded items index is changed   |
 | **itemClick**                                  | Stream that emits when an item is clicked              |
 | **thumbClick**                                 | Stream that emits when a thumbnail is clicked          |
+| **playingChanged**                             | Stream that emits when playing the slide show changes  |
 
 ## Gallery Config API
 
