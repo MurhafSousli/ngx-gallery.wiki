@@ -92,7 +92,7 @@ GalleryModule.forRoot({
 
 or for a specific gallery using the `GalleryRef`
 
-```
+```ts
 const config: GalleryConfig = {
   autoPlay: true
 };
