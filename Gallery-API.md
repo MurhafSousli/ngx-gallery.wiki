@@ -24,6 +24,7 @@ Here is the list of inputs, outputs, and functions available in the `GalleryComp
 | **[counter]**                 | true          | Show counter                                                        |
 | **[dots]**                    | false         | Show dots navigation                                                |
 | **[thumb]**                   | true          | Show thumbnails navigation                                          |
+| **[thumbMode]**               | `strict`      | Thumbnails sliding mode `strict` or `free`                          |
 | **[thumbWidth]**              | 120           | Thumbnail width                                                     |
 | **[thumbHeight]**             | 90            | Thumbnail height                                                    |
 | **[thumbPosition]**           | `bottom`      | Thumbnails position `top`, `left`, `right`, `bottom`                |
@@ -105,17 +106,22 @@ Here are the available options in `GalleryConfig`
 | **gestures**           | true          | Use touch events (require hammer.js)                      |
 | **loadingStrategy**    | `default`     | Set how items should load `default`, `lazy` and `preload` |
 | **slidingDirection**   | `horizontal`  | Set sliding direction `horizontal`, `vertical`            |
-| **fluid**              | false         | Full screen width gallery                                 |
 | **loop**               | false         | loop for `next()` and `prev()` functions                  |
 | **panSensitivity**     | 25            | Sliding sensitivity                                       |
 | **zoomOut**            | 0             | Zoom out of the main slider                               |
 | **counter**            | true          | Show counter                                              |
+| **nav**                | true          | Show next and prev navigation                             |
 | **dots**               | false         | Show dots navigation                                      |
 | **thumb**              | true          | Show thumbnails navigation                                |
 | **thumbWidth**         | 120           | Thumbnail width                                           |
 | **thumbHeight**        | 90            | Thumbnail height                                          |
 | **thumbPosition**      | `bottom`      | Thumbnails position `top`, `left`, `right`, `bottom`      |
+| **thumbMode**          | `strict`      | Thumbnails sliding mode `strict` or `free`                |
 | **disableThumb**       | false         | Disable Thumbnails clicks                                 |
+| **autoPlay**           | false         | Start slide show automatically                            |
+| **playingInterval**    | 3000          | Slide show interval                                       |
+| **navIcon**            | default icon  | An inline svg data for the next and prev navigation       |
+| **loadingIcon**        | default icon  | An inline svg data for the image loader icon              |
 
 ## Gallery Service API
 
