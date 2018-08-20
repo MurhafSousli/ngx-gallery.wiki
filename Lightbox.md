@@ -34,8 +34,8 @@ import { LightboxModule } from  '@ngx-gallery/lightbox';
 #### 2. Import gallery styles `src/styles.scss`
 
 ```scss
-@import '~@ngx-gallery/core/styles/gallery';
-@import '~@ngx-gallery/core/styles/lightbox';
+@import '~@ngx-gallery/core/styles/scss/gallery';
+@import '~@ngx-gallery/core/styles/scss/lightbox';
 ```
 
 #### 3. Pass the gallery reference id to the lightbox service to open
