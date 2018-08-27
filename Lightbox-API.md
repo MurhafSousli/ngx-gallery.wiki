@@ -4,6 +4,8 @@
 | ------------------------------------- | ------------------------------------------------------ |
 | **setConfig(config: LightboxConfig)** | Set lightbox config                                    |
 | **open(index: number)**               | Open lightbox                                          |
+| **open(index: number, id?: string)**  | Open lightbox for a specific gallery id                |
+| **open(index, id?: string, config?: LightboxConfig)**   | Open lightbox with custom config     |
 | **close()**                           | Close lightbox                                         |
 | **opened**                            | Stream that emits when lightbox is opened              |
 | **closed**                            | Stream that emits when lightbox is closed              |
