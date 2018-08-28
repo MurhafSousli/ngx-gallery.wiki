@@ -132,7 +132,7 @@ export class AppComponent implements OnInit {
 }
 ```
 
-- For creating custom templates, check [Advanced guide](https://github.com/MurhafSousli/ngx-gallery/wiki/advanced)
+- For creating custom templates, check the [advanced usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Advanced-Usage)
 - A full list of gallery component inputs can be found in [Gallery API](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-API)
 - [Basic Example Demo](https://murhafsousli.github.io/ngx-gallery/#/gallery).
 
