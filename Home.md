@@ -29,6 +29,7 @@ This library consists of 3 packages:
 * Navigation
 * Auto-detect
 * Lightbox
+* Error handling support
 * Multiple instances support
 * Gestures support
 * Universal support
