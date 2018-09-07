@@ -19,12 +19,14 @@ yarn add @ngx-gallery/core @ngx-gallery/lightbox @angular/cdk
 
 ```ts
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
+import { RouterModule } from '@angular/router';
 import { GalleryModule } from  '@ngx-gallery/core';
 import { LightboxModule } from  '@ngx-gallery/lightbox';
 
 @NgModule({
  imports: [
     BrowserAnimationsModule,
+    RouterModule.forRoot([...]),
     GalleryModule.forRoot(galleryConfig?),
     LightboxModule.forRoot(lightboxConfig?)
  ]
