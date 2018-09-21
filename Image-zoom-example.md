@@ -2,12 +2,14 @@
 
 Here is a [stackblitz example](https://stackblitz.com/edit/ngx-gallery-imageviewer) how to integrate [ngx-imageviewer](https://github.com/hallysonh/ngx-imageviewer)
 
-```ts
+```jade
+<gallery id="basic-test" fluid [items]="items" [itemTemplate]="itemTemplate" [gestures]="false"></gallery>
+
 <ng-template #itemTemplate let-index="index" let-type="type" let-data="data" let-currIndex="currIndex">
-	<span *ngIf="type === 'imageViewer' && index === currIndex" [@slideAnimation] class="item-text">
+  <ng-container *ngIf="type === 'imageViewer' && index === currIndex">
 
     <ngx-imageviewer [src]="data.src"></ngx-imageviewer>
 
-  </span>
+  </ng-container>
 </ng-template>
 ```
