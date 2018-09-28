@@ -36,7 +36,7 @@ This library consists of 3 packages:
 
 ## Issues
 
-If you identify any errors in this module or have an idea for an improvement, please open an [issue](https://github.com/MurhafSousli/ng-gallery/issues).
+If you identify any errors in this module or have an idea for an improvement, please open an [issue](https://github.com/MurhafSousli/ngx-gallery/issues).
 
 ## Author
 
