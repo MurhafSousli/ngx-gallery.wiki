@@ -140,7 +140,7 @@ export class AppComponent implements OnInit {
 
 #### Using component inputs
 
-```html
+```xml
 <gallery thumbPosition="left"></gallery>
 ```
 
