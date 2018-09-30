@@ -1,5 +1,11 @@
 ![image](https://user-images.githubusercontent.com/8130692/42197362-16de0544-7e8b-11e8-91d4-5aec78edb321.png)
  
+The usage of the lightbox is pretty straight forward
+
+1. Get a gallery ref and load some items in it
+2. Display the items in the template
+2. Use the lightbox service `lightbox.open(index)` to open it on image click
+
 ```ts
 import { Component, OnInit } from '@angular/core';
 import { Gallery, GalleryItem } from '@ngx-gallery/core';
@@ -25,6 +31,7 @@ export class AppComponent implements OnInit {
   constructor(public gallery: Gallery, public lightbox: Lightbox) { }
 
   ngOnInit() {
+    // 1. Get a gallery ref and load some items in it
     this.gallery.ref('lightbox').load(items);
   }
 }
@@ -36,7 +43,7 @@ See [Lightbox Example](https://murhafsousli.github.io/ngx-gallery/#/lightbox), [
 
 By default fullscreen is obtained on small size screen (mobile) but you can set it as default for all screen sizes
 
-Example:
+**Example:**
 
 ```ts
 GalleryModule.forRoot()
