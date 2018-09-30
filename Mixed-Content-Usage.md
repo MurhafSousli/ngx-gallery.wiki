@@ -16,8 +16,7 @@ export class AppComponent implements OnInit {
 
     galleryRef.addImage({
       src: 'IMAGE_URL',
-      thumb: '(OPTIONAL)IMAGE_THUMBNAIL_URL',
-      title: 'Some title'
+      thumb: '(OPTIONAL)IMAGE_THUMBNAIL_URL'
     });
 
     galleryRef.addVideo({
