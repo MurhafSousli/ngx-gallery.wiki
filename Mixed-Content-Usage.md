@@ -21,7 +21,7 @@ export class AppComponent implements OnInit {
     });
 
     galleryRef.addVideo({
-      src: 'VIDEO_URL',
+      src: 'VIDEO_URL', // or ['MP4_URL', 'OGG_URL']
       thumb: '(OPTIONAL)VIDEO_THUMBNAIL_URL',
       poster: '(OPTIONAL)VIDEO_POSTER_URL'
     });
