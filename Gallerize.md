@@ -41,14 +41,7 @@ import { GallerizeModule } from  '@ngx-gallery/gallerize';
 })
 ```
 
-#### 2. Import gallery styles `src/styles.scss`
-
-```scss
-@import '~@ngx-gallery/core/styles/gallery';
-@import '~@ngx-gallery/core/styles/lightbox';
-```
-
-#### 3. Add `[gallerize]` on images container
+#### 2. Add `[gallerize]` on images container
 
 ##### Auto-detect images
 
