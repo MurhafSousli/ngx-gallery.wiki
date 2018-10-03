@@ -30,13 +30,7 @@ import { GalleryModule } from '@ngx-gallery/core';
 
 `gallery.forRoot(config)` accepts an optional parameter for setting the default config, [learn more!](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-API#gallery-config-api)
 
-#### 2. Import gallery styles `src/styles.scss`
-
-```scss
-@import '~@ngx-gallery/core/styles/scss/gallery';
-```
-
-#### 3. Load items into the gallery
+#### 2. Load items into the gallery
 
 - For basic usage, see [Gallery Example](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-Usage) | [Basic Example Demo](https://murhafsousli.github.io/ngx-gallery/#/gallery).
 - For adding mutliple items types (image, video, youtube, iframe), see [Mixed Content](https://github.com/MurhafSousli/ngx-gallery/wiki/Mixed-Content-Usage) | [Mixed Content Demo](https://murhafsousli.github.io/ngx-gallery/#/advanced)
