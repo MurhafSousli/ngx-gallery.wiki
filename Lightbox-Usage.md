@@ -9,14 +9,13 @@ The usage of the lightbox is pretty straight forward
 ```ts
 import { Component, OnInit } from '@angular/core';
 import { Gallery, GalleryItem } from '@ngx-gallery/core';
-import { Lightbox } from '@ngx-gallery/lightbox';
 
 @Component({
   template: `
     <div class="grid">
       <div class="grid-item" 
            *ngFor="let item of items; let i = index"
-           (click)="lightbox.open(i)">
+           [lightbox]="i" [gallery]="galleryId">
 
         <img [src]="item.data.thumbnail">
 
@@ -26,13 +25,15 @@ import { Lightbox } from '@ngx-gallery/lightbox';
 })
 export class AppComponent implements OnInit {
 
+  galleryId = 'myLightbox';
   items: GalleryItem[];
 
   constructor(public gallery: Gallery, public lightbox: Lightbox) { }
 
   ngOnInit() {
-    // 1. Get a gallery ref and load some items in it
-    this.gallery.ref('lightbox').load(items);
+    // Load items into gallery
+    const galleryRef = this.gallery.ref(this.galleryId);
+    galleryRef.load(this.items);
   }
 }
 ```
