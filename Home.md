@@ -35,6 +35,12 @@ This library consists of 3 packages:
 * Gestures support
 * Universal support
 
+## Support
+
+Please give **NgxGallery** a :star: 
+
+[![npm](https://c5.patreon.com/external/logo/become_a_patron_button.png)](https://www.patreon.com/bePatron?u=5594898)
+
 ## Issues
 
 If you identify any errors in this module or have an idea for an improvement, please open an [issue](https://github.com/MurhafSousli/ngx-gallery/issues).
