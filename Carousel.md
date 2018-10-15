@@ -1,5 +1,3 @@
-
-
 Each carousel item is wrapped inside `<ng-template slideItem>`
 
 ```html
