@@ -1,4 +1,6 @@
-Each carousel item is represented like
+
+
+Each carousel item is wrapped inside `<ng-template slideItem>`
 
 ```html
 <carousel>
@@ -18,7 +20,7 @@ Each carousel item is represented like
 </carousel>
 ```
 
-Loop over an array of items
+Use `ngFor` to loop over an array of items
 
 ```html
 <carousel>
@@ -32,7 +34,7 @@ Loop over an array of items
 
 If you prefer the sugar syntax
 
-```xml
+```html
 <carousel>
 
   <ng-container *ngFor="let item of items">
@@ -44,9 +46,9 @@ If you prefer the sugar syntax
 </carousel>
 ```
 
-Add carousel dots and navigation buttons
+Add carousel dots and navigation components
 
-```xml
+```html
 <carousel>
 
   <ng-template slideItem ngFor let-item [ngForOf]="items">
