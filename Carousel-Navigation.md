@@ -16,6 +16,8 @@ To add the navigation arrows on a carousel, use the component `<carousel-nav>` i
 
 If you want to change the default navigation icons, all you have to do is to wrap your custom icon in an `ng-template` and put it inside `<carousel-nav>` component
 
+ > **Note** use an icon that represents the next button and the carousel will automatically invert it and use it for the previous button.
+
 **Example:**
 
 ```html
