@@ -1,0 +1,35 @@
+To add the navigation arrows on a carousel, use the component `<carousel-nav>` inside the `<carousel>` component
+
+**Example:**
+
+```html
+<carousel>
+
+  <ng-template slideItem ngFor let-item [ngForOf]="items">
+      {{item}}
+  </ng-template>
+
+  <carousel-nav></carousel-nav>
+</carousel>
+```
+
+### Custom navigation icons
+
+If you want to change the default navigation icons, all you have to do is to wrap your custom icon in an `ng-template` and put it inside `<carousel-nav>` component
+
+**Example:**
+
+```html
+<carousel>
+
+  <ng-template slideItem ngFor let-item [ngForOf]="items">
+      {{item}}
+  </ng-template>
+
+  <carousel-nav>
+    <ng-template>
+       <mat-icon svgIcon="chevron_right"></mat-icon>
+    </ng-template>
+  </carousel-nav>
+</carousel>
+```
