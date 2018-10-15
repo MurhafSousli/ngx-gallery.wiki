@@ -59,3 +59,8 @@ Add carousel dots and navigation components
   <carousel-nav></carousel-nav>
 </carousel>
 ```
+
+#### Related
+
+* [Carousel Navigation](https://github.com/MurhafSousli/ngx-gallery/wiki/Carousel-Navigation)
+* [Carousel Dots](https://github.com/MurhafSousli/ngx-gallery/wiki/Carousel-Dots)
