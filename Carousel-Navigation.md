@@ -4,9 +4,8 @@ To add the navigation arrows on a carousel, use the component `<carousel-nav>` i
 
 ```html
 <carousel>
-
   <ng-template slideItem ngFor let-item [ngForOf]="items">
-      {{item}}
+      ...
   </ng-template>
 
   <carousel-nav></carousel-nav>
@@ -21,9 +20,8 @@ If you want to change the default navigation icons, all you have to do is to wra
 
 ```html
 <carousel>
-
   <ng-template slideItem ngFor let-item [ngForOf]="items">
-      {{item}}
+      ...
   </ng-template>
 
   <carousel-nav>
