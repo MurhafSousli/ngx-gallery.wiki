@@ -23,21 +23,9 @@ Use `ngFor` to loop over an array of items
 ```html
 <carousel>
 
-  <ng-template slideItem ngFor let-item [ngForOf]="items">
-      {{item}}
-  </ng-template>
-
-</carousel>
-```
-
-If you prefer the sugar syntax
-
-```html
-<carousel>
-
   <ng-container *ngFor="let item of items">
     <ng-template slideItem>
-       {{item}}
+       ...
     </ng-template>
   </ng-container>
 
@@ -49,9 +37,11 @@ Add carousel dots and navigation components
 ```html
 <carousel>
 
-  <ng-template slideItem ngFor let-item [ngForOf]="items">
-      {{item}}
-  </ng-template>
+  <ng-container *ngFor="let item of items">
+    <ng-template slideItem>
+       ...
+    </ng-template>
+  </ng-container>
 
   <carousel-dots></carousel-dots>
   <carousel-nav></carousel-nav>
