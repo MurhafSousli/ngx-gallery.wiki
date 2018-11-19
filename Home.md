@@ -1,7 +1,7 @@
 <p align="center">
   <img width="150px" src="https://user-images.githubusercontent.com/8130692/36171173-ad0da54c-1112-11e8-85bf-843c5f70efdc.png" style="max-width:100%;">
 </p>
-<h1 align="center">Angular Gallery v3.x.x </h1>
+<h1 align="center">Angular Gallery v4.x.x </h1>
 
 <p align="center">Simplifies the process of creating beautiful image galleries for the web and mobile devices.</p>
 
