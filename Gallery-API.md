@@ -128,7 +128,7 @@ Here are the available options in `GalleryConfig`
 | **thumbMode**          | `strict`      | Thumbnails sliding mode `strict` or `free`                |
 | **disableThumb**       | false         | Disable Thumbnails clicks                                 |
 | **autoPlay**           | false         | Start slide show automatically                            |
-| **playingInterval**    | 3000          | Slide show interval                                       |
+| **playerInterval**     | 3000          | Slide show interval                                       |
 | **navIcon**            | default icon  | An inline svg data for the next and prev navigation       |
 | **loadingIcon**        | default icon  | An inline svg data for the image loader icon              |
 
