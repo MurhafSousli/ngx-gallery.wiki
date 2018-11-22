@@ -52,8 +52,7 @@ import { LIGHTBOX_CONFIG } from '@ngx-gallery/lightbox';
     {
       provide: LIGHTBOX_CONFIG,
       useValue: {
-        dots: true,
-        imageSize: 'cover'
+        keyboardShortcuts: false
       }
     }
   ]
