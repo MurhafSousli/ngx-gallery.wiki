@@ -33,7 +33,7 @@ Here is the list of inputs, outputs, and functions available in the `GalleryComp
 | **[thumbHeight]**             | 90            | Thumbnail height                                                    |
 | **[thumbPosition]**           | `bottom`      | Thumbnails position `top`, `left`, `right`, `bottom`                |
 | **[autoPlay]**                | false         | Start slide show automatically                                      |
-| **[playingInterval]**         | 3000          | Slide show interval                                                 |
+| **[playerInterval]**          | 3000          | Slide show interval                                                 |
 | **[disableThumb]**            | false         | Disable Thumbnails clicks                                           |
 | **(indexChange)**             |               | Stream that emits when current index changes                        |
 | **(itemsChange)**             |               | Stream that emits when items change                                 |
