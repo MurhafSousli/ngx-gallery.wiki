@@ -15,7 +15,7 @@ yarn add @ngx-gallery/core
 
 ## Usage
 
-#### 1. Import `GalleryModule` in the root module
+#### 1. Import `GalleryModule`
 
 ```ts
 import { GalleryModule } from '@ngx-gallery/core';
@@ -23,18 +23,43 @@ import { GalleryModule } from '@ngx-gallery/core';
 @NgModule({
  imports: [
     // ...
-    GalleryModule.forRoot()
+    GalleryModule
  ]
 })
 ```
 
-`gallery.forRoot(config)` accepts an optional parameter for setting the default config, [learn more!](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-API#gallery-config-api)
+Use `GalleryModule.withConfig({ ... })` to set config that applies on the module and its children.
 
 #### 2. Load items into the gallery
 
 - For basic usage, see [Gallery Example](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-Usage) | [Basic Example Demo](https://murhafsousli.github.io/ngx-gallery/#/gallery).
 - For adding mutliple items types (image, video, youtube, iframe), see [Mixed Content](https://github.com/MurhafSousli/ngx-gallery/wiki/Mixed-Content-Usage) | [Mixed Content Demo](https://murhafsousli.github.io/ngx-gallery/#/advanced)
 - For custom templates, see the [Advanced Example](https://github.com/MurhafSousli/ngx-gallery/wiki/Advanced-Usage) | [Advanced Example Demo](https://murhafsousli.github.io/ngx-gallery/#/advanced).
+
+## Lazy loading
+
+To set global config that applies on all galleries across the app, set the config value using `GALLERY_CONFIG` token
+
+**Example:**
+
+```ts
+import { GALLERY_CONFIG } from '@ngx-gallery/core';
+
+@NgModule({
+  providers: [
+    {
+      provide: GALLERY_CONFIG,
+      useValue: {
+        dots: true,
+        imageSize: 'cover'
+      }
+    }
+  ]
+})
+export class AppModule { }
+```
+
+And just import `GalleryModule` in the feature module(s)
 
 ## Gesture Support (optional)
 
