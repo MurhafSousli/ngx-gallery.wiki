@@ -28,7 +28,7 @@ export class AppComponent implements OnInit {
   galleryId = 'myLightbox';
   items: GalleryItem[];
 
-  constructor(public gallery: Gallery, public lightbox: Lightbox) { }
+  constructor(public gallery: Gallery) { }
 
   ngOnInit() {
     // Load items into gallery
