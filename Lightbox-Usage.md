@@ -14,10 +14,11 @@ import { Gallery, GalleryItem } from '@ngx-gallery/core';
   template: `
     <div class="grid">
       <div class="grid-item" 
-           *ngFor="let item of items; let i = index"
-           [lightbox]="i" [gallery]="galleryId">
+           *ngFor="let item of items; index as i"
+           [lightbox]="i"
+           [gallery]="galleryId">
 
-        <img [src]="item.data.thumbnail">
+        <img [src]="item.data.thumb">
 
       </div>
     </div>
@@ -47,8 +48,8 @@ By default fullscreen is obtained on small size screen (mobile) but you can set 
 **Example:**
 
 ```ts
-GalleryModule.forRoot()
-LightboxModule.forRoot({
+GalleryModule,
+LightboxModule.withConfig({
   panelClass: 'fullscreen'
 })
 ```
@@ -64,4 +65,4 @@ openLightbox() {
 ```
 
 
-Moreover, There is a directive `[gallerize]` that you can use to add the images from your template automatically to the lightbox, however, it will use the same image for the thumbnail. check [auto-detect example](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-directive)
+Moreover, There is a directive `[gallerize]` that loads you can use to add the images from your template automatically to the lightbox, check [Galleries example](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-directive)
