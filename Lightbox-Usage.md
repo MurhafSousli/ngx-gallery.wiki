@@ -29,17 +29,12 @@ let items = data.map(item =>
 this.gallery.ref().load(this.items);
 ```
 
-Now you can either open them using the service
+### 3. Add `[lightbox]` on each thumbnail in your template
 
-Display thumbnails in the template and let `[lightbox]` directive to do the job
 ```html
-<div class="image-thumbnail" 
-         *ngFor="let item of items; index as i"
-         [lightbox]="i">
-
-  <img [src]="item.data.thumb">
-
-</div>
+<img *ngFor="let item of items; index as i" 
+     [lightbox]="i"
+     [src]="item.data.thumb">
 ```
 
 **Full example:**
@@ -50,13 +45,9 @@ import { Gallery, GalleryItem } from '@ngx-gallery/core';
 
 @Component({
   template: `
-    <div class="image-thumbnail" 
-         *ngFor="let item of items; index as i"
-         [lightbox]="i">
-
-      <img [src]="item.data.thumb">
-
-    </div>
+    <img *ngFor="let item of items; index as i"
+         [lightbox]="i"
+         [src]="item.data.thumb">
   `
 })
 export class AppComponent implements OnInit {
@@ -66,7 +57,8 @@ export class AppComponent implements OnInit {
     new ImageItem({ src: item.srcUrl, thumb: item.previewUrl })
   );
 
-  constructor(public gallery: Gallery) { }
+  constructor(public gallery: Gallery) {
+  }
 
   ngOnInit() {
     // Load items into the gallery
@@ -80,6 +72,8 @@ See [Lightbox Example](https://murhafsousli.github.io/ngx-gallery/#/lightbox), [
 ### Open the lightbox manually
 
 ```ts
+import { Lightbox } from '@ngx-gallery/lightbox';
+
 constructor(public lightbox: Lightbox) {
 }
 
