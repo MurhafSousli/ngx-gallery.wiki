@@ -11,7 +11,7 @@ import { map } from 'rxjs/operators';
 @Component({
   selector: 'gallery-example',
   template: `
-      <gallery *ngIf="breakpoint$ | async; let config"
+      <gallery *ngIf="galleryConfig$ | async; let config"
                [items]="images$ | async"
                [thumbWidth]="config.thumbWidth"
                [thumbHeight]="config.thumbHeight"
@@ -19,11 +19,11 @@ import { map } from 'rxjs/operators';
   `
 })
 class MyComponent {
-  breakpoint$: Observable<boolean>;
+  galleryConfig$: Observable<GalleryConfig>;
 
   constructor(breakpointObserver: BreakpointObserver) {
 
-    this.breakpoint$ = breakpointObserver.observe([
+    this.galleryConfig$ = breakpointObserver.observe([
       Breakpoints.HandsetPortrait
     ]).pipe(
       map(res => {
@@ -58,7 +58,7 @@ import { map } from 'rxjs/operators';
 @Component({
   selector: 'gallery-example',
   template: `
-      <gallery *ngIf="media$ | async; let config"
+      <gallery *ngIf="galleryConfig$ | async; let config"
                [items]="images$ | async"
                [thumbWidth]="config.thumbWidth"
                [thumbHeight]="config.thumbHeight"
@@ -69,11 +69,11 @@ export class GalleryExampleComponent {
 
   readonly images$: Observable<GalleryItem[]>;
 
-  readonly media$: Observable<GalleryConfig>;
+  readonly galleryConfig$: Observable<GalleryConfig>;
 
   constructor(media: ObservableMedia) {
 
-    this.media$ = media.asObservable().pipe(
+    this.galleryConfig$ = media.asObservable().pipe(
       map((res: MediaChange) => {
         if (res.mqAlias === 'sm' || res.mqAlias === 'xs') {
           return {
