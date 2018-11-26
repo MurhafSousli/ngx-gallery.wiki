@@ -12,34 +12,29 @@ import { Gallery, GalleryItem } from '@ngx-gallery/core';
 
 @Component({
   template: `
-    <div class="grid">
-      <div class="grid-item" 
-           *ngFor="let item of items; index as i"
-           [lightbox]="i"
-           [gallery]="galleryId">
+    <div class="image-thumbnail" 
+         *ngFor="let item of items; index as i"
+         [lightbox]="i">
 
-        <img [src]="item.data.thumb">
+      <img [src]="item.data.thumb">
 
-      </div>
     </div>
   `
 })
 export class AppComponent implements OnInit {
 
-  galleryId = 'myLightbox';
   items: GalleryItem[];
 
   constructor(public gallery: Gallery) { }
 
   ngOnInit() {
     // Load items into gallery
-    const galleryRef = this.gallery.ref(this.galleryId);
-    galleryRef.load(this.items);
+    this.gallery.ref().load(this.items);
   }
 }
 ```
 
-See [Lightbox Example](https://murhafsousli.github.io/ngx-gallery/#/lightbox), [Stackblitz](https://stackblitz.com/edit/ngx-gallery?file=app%2Fapp.component.ts)
+See [Lightbox Example](https://murhafsousli.github.io/ngx-gallery/#/lightbox), [Lightbox Stackblitz](https://stackblitz.com/edit/ngx-gallery-lightbox)
 
 ### For fullscreen mode
 
