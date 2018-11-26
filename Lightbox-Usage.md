@@ -37,6 +37,8 @@ this.gallery.ref().load(this.items);
      [src]="item.data.thumb">
 ```
 
+Now every image element click will open the lightbox to the proper item
+
 **Full example:**
 
 ```ts
@@ -105,6 +107,8 @@ openLightbox() {
   });
 }
 ```
+See [Lightbox-API](https://github.com/MurhafSousli/ngx-gallery/wiki/Lightbox-API)
 
+***
 
 Moreover, There is a directive `[gallerize]` that loads the images from the template and opens the lightbox on thumbnails click, check [Galleries example](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-directive)
