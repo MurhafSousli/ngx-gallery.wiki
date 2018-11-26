@@ -2,9 +2,47 @@
  
 The usage of the lightbox is pretty straight forward
 
-1. Get a gallery ref and load some items in it
-2. Display the items in the template
-2. Use the lightbox service `lightbox.open(index)` to open it on image click
+### 1. Create gallery items
+
+```ts
+// Assume you have the following data
+const data = [
+  {
+    srcUrl: 'https://preview.ibb.co/jrsA6R/img12.jpg',
+    previewUrl: 'https://preview.ibb.co/jrsA6R/img12.jpg'
+  },
+  {
+    srcUrl: 'https://preview.ibb.co/kPE1D6/clouds.jpg',
+    previewUrl: 'https://preview.ibb.co/kPE1D6/clouds.jpg'
+  }
+];
+
+// Map the data to gallery image items
+let items = data.map(item =>
+  new ImageItem({ src: item.srcUrl, thumb: item.previewUrl })
+);
+```
+
+### 2. Load them in the gallery
+
+```ts
+this.gallery.ref().load(this.items);
+```
+
+Now you can either open them using the service
+
+Display thumbnails in the template and let `[lightbox]` directive to do the job
+```html
+<div class="image-thumbnail" 
+         *ngFor="let item of items; index as i"
+         [lightbox]="i">
+
+  <img [src]="item.data.thumb">
+
+</div>
+```
+
+**Full example:**
 
 ```ts
 import { Component, OnInit } from '@angular/core';
@@ -23,12 +61,15 @@ import { Gallery, GalleryItem } from '@ngx-gallery/core';
 })
 export class AppComponent implements OnInit {
 
-  items: GalleryItem[];
+  // Map the data to gallery image items
+  items: GalleryItem[] = data.map(item =>
+    new ImageItem({ src: item.srcUrl, thumb: item.previewUrl })
+  );
 
   constructor(public gallery: Gallery) { }
 
   ngOnInit() {
-    // Load items into gallery
+    // Load items into the gallery
     this.gallery.ref().load(this.items);
   }
 }
@@ -36,9 +77,21 @@ export class AppComponent implements OnInit {
 
 See [Lightbox Example](https://murhafsousli.github.io/ngx-gallery/#/lightbox), [Lightbox Stackblitz](https://stackblitz.com/edit/ngx-gallery-lightbox)
 
+### Open the lightbox manually
+
+```ts
+constructor(public lightbox: Lightbox) {
+}
+
+openLightbox(index: number) {
+  this.lightbox.open(index);
+}
+```
+
+
 ### For fullscreen mode
 
-By default fullscreen is obtained on small size screen (mobile) but you can set it as default for all screen sizes
+By default fullscreen is obtained on small size screen (mobile) but you can set it as the default for all screen sizes
 
 **Example:**
 
@@ -49,15 +102,15 @@ LightboxModule.withConfig({
 })
 ```
 
-Or straight within the open function
+Or straight through the open function
 
 ```ts
 openLightbox() {
-  this.lightbox.open(0, 'lightbox', {
+  this.lightbox.open(0, 'lightboxId', {
     panelClass: 'fullscreen'
   });
 }
 ```
 
 
-Moreover, There is a directive `[gallerize]` that loads you can use to add the images from your template automatically to the lightbox, check [Galleries example](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-directive)
+Moreover, There is a directive `[gallerize]` that loads the images from the template and opens the lightbox on thumbnails click, check [Galleries example](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-directive)
