@@ -36,9 +36,9 @@ Use `GalleryModule.withConfig({ ... })` to set config that applies on the module
 - For adding mutliple items types (image, video, youtube, iframe), see [Mixed Content](https://github.com/MurhafSousli/ngx-gallery/wiki/Mixed-Content-Usage) | [Mixed Content Demo](https://murhafsousli.github.io/ngx-gallery/#/advanced)
 - For custom templates, see the [Advanced Example](https://github.com/MurhafSousli/ngx-gallery/wiki/Advanced-Usage) | [Advanced Example Demo](https://murhafsousli.github.io/ngx-gallery/#/advanced).
 
-## Lazy loading
+## Set global config
 
-To set global config that applies on all galleries across the app, set the config value using `GALLERY_CONFIG` token
+To set global config without loading the library in the root module, use the `GALLERY_CONFIG` token
 
 **Example:**
 
@@ -59,7 +59,7 @@ import { GALLERY_CONFIG } from '@ngx-gallery/core';
 export class AppModule { }
 ```
 
-And just import `GalleryModule` in the feature module(s)
+And just import `GalleryModule` in the feature module(s) 
 
 ## Gesture Support (optional)
 
