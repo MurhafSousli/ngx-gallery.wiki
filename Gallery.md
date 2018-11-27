@@ -4,13 +4,13 @@
 **NPM**
 
 ```bash
-npm i -S @ngx-gallery/core
+npm i -S @ngx-gallery/core @angular/animations
 ```
 
 **YARN**
 
 ```bash
-yarn add @ngx-gallery/core
+yarn add @ngx-gallery/core @angular/animations
 ```
 
 ## Usage
