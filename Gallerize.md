@@ -12,7 +12,7 @@ The directive `gallerize` is used to create lightbox gallery from image elements
 **NPM**
 
 ```bash
-npm install --save @ngx-gallery/core @ngx-gallery/lightbox @ngx-gallery/gallerize @angular/cdk
+npm i -S @ngx-gallery/core @ngx-gallery/lightbox @ngx-gallery/gallerize @angular/cdk
 ```
 
 **YARN**
@@ -23,7 +23,7 @@ yarn add @ngx-gallery/core @ngx-gallery/lightbox @ngx-gallery/gallerize @angular
 
 ## Usage
 
-#### 1. Import `GalleryModule` in the root module
+#### 1. Import `GalleryModule`, `LightboxModule` and `GallerizeModule`
 
 ```ts
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
@@ -34,8 +34,8 @@ import { GallerizeModule } from  '@ngx-gallery/gallerize';
 @NgModule({
  imports: [
     BrowserAnimationsModule,
-    GalleryModule.forRoot(galleryConfig?),
-    GalleryLightbox.forRoot(lightboxConfig?),
+    GalleryModule,
+    GalleryLightbox,
     GallerizeModule
  ]
 })
@@ -65,10 +65,4 @@ Detect background images of elements with selector `.gallery-img`
 </div>
 ```
 
-**Gallerize** is also compatible with the `<gallery>` component, if you want to trigger the lightbox on a gallery item's click, just add `gallerize` on your gallery component.
-
-```html
-<gallery gallerize [items]="cameraImages"></gallery>
-```
-
-See [Auto-detect Example](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-directive)
+See [Gallerize Usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-directive)
