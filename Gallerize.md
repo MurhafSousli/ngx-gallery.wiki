@@ -26,14 +26,12 @@ yarn add @ngx-gallery/core @ngx-gallery/lightbox @ngx-gallery/gallerize @angular
 #### 1. Import `GalleryModule`, `LightboxModule` and `GallerizeModule`
 
 ```ts
-import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import { GalleryModule } from  '@ngx-gallery/core';
 import { LightboxModule } from  '@ngx-gallery/lightbox';
 import { GallerizeModule } from  '@ngx-gallery/gallerize';
 
 @NgModule({
  imports: [
-    BrowserAnimationsModule,
     GalleryModule,
     GalleryLightbox,
     GallerizeModule
