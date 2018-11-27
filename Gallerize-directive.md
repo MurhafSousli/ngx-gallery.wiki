@@ -77,4 +77,4 @@ To use multiple galleries, just set a unique id, e.g. `gallerize="gallery-123"`
 </div>
 ```
 
-Here is a [multiple gallerize stacklitz](https://stackblitz.com/edit/ngx-gallery-multiple-gallerize).
+Here is a [multiple gallerize stackblitz](https://stackblitz.com/edit/ngx-gallery-multiple-gallerize).
