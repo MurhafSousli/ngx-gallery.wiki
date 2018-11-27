@@ -41,11 +41,7 @@ import { GallerizeModule } from  '@ngx-gallery/gallerize';
 })
 ```
 
-#### 2. Add `[gallerize]` on images container
-
-##### Auto-detect images
-
-There are use cases when images are received as HTML format, this directive takes the headache of fetching the src paths for you and connect them automatically to the lightbox.
+**Example:**
 
 ```html
 <div class="container" gallerize>
@@ -53,16 +49,4 @@ There are use cases when images are received as HTML format, this directive take
 </div>
 ```
 
-> By default, Gallerize will process all img elements, but you can limit that to elements with a specific selector.
-
-#### Selector example
-
-Detect background images of elements with selector `.gallery-img`
-
-```html
-<div class="container" gallerize selector=".gallery-img">
-  <div *ngFor="let srcPath of images" class="gallery-img" [style.backgroundImage]="'url(' + srcPath + ')'"></div>
-</div>
-```
-
-See [Gallerize Usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-directive)
+See [Gallerize Examples](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-Examples)
