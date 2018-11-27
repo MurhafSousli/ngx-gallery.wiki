@@ -21,7 +21,7 @@
 - **Gallerize**
 
   * [Gallerize installation](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize)
-  * [Gallerize usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-directive)
+  * [Gallerize usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-Examples)
 
 - **Others**
   * [Image zoom example](https://github.com/MurhafSousli/ngx-gallery/wiki/Image-zoom-example)
