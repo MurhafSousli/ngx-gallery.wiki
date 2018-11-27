@@ -12,13 +12,13 @@ The directive `gallerize` is used to create lightbox gallery from image elements
 **NPM**
 
 ```bash
-npm i -S @ngx-gallery/core @ngx-gallery/lightbox @ngx-gallery/gallerize @angular/cdk
+npm i -S @ngx-gallery/core @ngx-gallery/lightbox @ngx-gallery/gallerize @angular/cdk @angular/animations
 ```
 
 **YARN**
 
 ```bash
-yarn add @ngx-gallery/core @ngx-gallery/lightbox @ngx-gallery/gallerize @angular/cdk
+yarn add @ngx-gallery/core @ngx-gallery/lightbox @ngx-gallery/gallerize @angular/cdk @angular/animations
 ```
 
 ## Usage
