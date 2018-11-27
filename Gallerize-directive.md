@@ -78,3 +78,15 @@ To use multiple galleries, just set a unique id, e.g. `gallerize="gallery-123"`
 ```
 
 Here is a [multiple gallerize stackblitz](https://stackblitz.com/edit/ngx-gallery-multiple-gallerize).
+
+***
+
+### Gallerize on `<gallery>` component
+
+**Gallerize** can also be used on `<gallery>` component, This will trigger the lightbox on a gallery item's click.
+
+```html
+<gallery gallerize [items]="items"></gallery>
+```
+
+Here is a [Gallerize on gallery stackblitz](https://stackblitz.com/edit/ngx-gallery-nqudkt?file=src%2Fapp%2Fhome%2Fhome.component.html)
