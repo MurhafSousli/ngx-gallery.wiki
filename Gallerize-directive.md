@@ -1,3 +1,7 @@
+### Basic usage
+
+Wrap elements inside a gallerize directive
+
 ```html
 <div class="container" gallerize>
    <img src="https://preview.ibb.co/jrsA6R/img12.jpg">
@@ -6,5 +10,73 @@
    <img src="https://preview.ibb.co/kZGsLm/img8.jpg">
 </div>
 ```
+You can also use normal element background instead of `img`
 
-Now when the images are clickable and they will open the lightbox
+```html
+<div class="container" gallerize>
+   <div [style.background]="'url(' + 'https://preview.ibb.co/jrsA6R/img12.jpg' + ')'"></div>
+   <div [style.background]="'url(' + 'https://preview.ibb.co/kPE1D6/clouds.jpg' + ')'"></div>
+   <div [style.background]="'url(' + 'https://preview.ibb.co/mwsA6R/img7.jpg' + ')'"></div>
+   <div [style.background]="'url(' + 'https://preview.ibb.co/kZGsLm/img8.jpg' + ')'"></div>
+</div>
+```
+
+### Define image's full and thumbnail sources
+
+Use the attributes `imageSrc` and `thumbSrc` to set image full size and thumbnail size
+
+```html
+<div class="container"
+     gallerize>
+  <img *ngFor="let image of images"
+       [src]="image.thumb"
+       [attr.imageSrc]="image.src"
+       [attr.thumbSrc]="image.thumb">
+</div>
+```
+
+### Gallerize specific elements
+
+Use the input `[selector]` to gallerize specific elements
+
+```html
+<div class="container" 
+     gallerize
+     selector=".gallery-img">
+  <div *ngFor="let image of images"
+       class="gallery-img"
+       [style.backgroundImage]="'url(' + image.thumb + ')'"
+       [attr.imageSrc]="image.src"
+       [attr.thumbSrc]="image.thumb"></div>
+</div>
+```
+
+https://stackblitz.com/edit/ngx-gallery-multiple-gallerize?file=src/app/home/home.component.ts
+
+### Multiple galleries
+
+To use multiple galleries, just set a unique id, e.g. `gallerize="gallery-123"`
+
+```html
+<h3>Gallery 1</h3>
+
+<div class="container"
+     gallerize="gallery-1">
+<img *ngFor="let image of data"
+      [src]="image.previewUrl"
+      [attr.imageSrc]="image.srcUrl"
+      [attr.thumbSrc]="image.previewUrl">
+</div>
+
+<h3>Gallery 2</h3>
+
+<div class="container"
+     gallerize="gallery-2">
+<img *ngFor="let image of data2"
+      [src]="image.previewUrl"
+      [attr.imageSrc]="image.srcUrl"
+      [attr.thumbSrc]="image.previewUrl">
+</div>
+```
+
+Here is a [multiple gallerize stacklitz](https://stackblitz.com/edit/ngx-gallery-multiple-gallerize).
