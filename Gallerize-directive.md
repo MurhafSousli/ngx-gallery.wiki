@@ -51,8 +51,6 @@ Use the input `[selector]` to gallerize specific elements
 </div>
 ```
 
-https://stackblitz.com/edit/ngx-gallery-multiple-gallerize?file=src/app/home/home.component.ts
-
 ### Multiple galleries
 
 To use multiple galleries, just set a unique id, e.g. `gallerize="gallery-123"`
