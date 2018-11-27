@@ -4,7 +4,7 @@
 **NPM**
 
 ```bash
-npm install --save @ngx-gallery/core @ngx-gallery/lightbox @angular/cdk
+npm i -S @ngx-gallery/core @ngx-gallery/lightbox @angular/cdk
 ```
 
 **YARN**
@@ -15,7 +15,7 @@ yarn add @ngx-gallery/core @ngx-gallery/lightbox @angular/cdk
 
 ## Usage
 
-#### 1. Import `GalleryModule` and `GalleryModule` in the root module
+#### 1. Import `GalleryModule` and `LightboxModule` in the root module
 
 ```ts
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
