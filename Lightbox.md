@@ -36,9 +36,9 @@ Use `LightboxModule.withConfig({ ... })` to set config that applies on the modul
 check the [Lightbox Usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Lightbox-Usage) or see it in action in the [Lightbox Example](https://murhafsousli.github.io/ngx-gallery/#/advanced).
 
 
-## Lazy loading
+### Global Configuration
 
-To set global config that applies on all lightbox overlays across the app, set the config value using `LIGHTBOX_CONFIG` token
+To set global configuration that applies on all lightbox overlays across the app, set the config value using `LIGHTBOX_CONFIG` token
 
 **Example:**
 
