@@ -35,6 +35,10 @@ This library consists of 3 packages:
 * Gestures support
 * Universal support
 
+## Note
+
+The current solution won't work properly for a large set of gallery items, use up to 30 at a time.
+
 ## Support
 
 Please give **NgxGallery** a :star: 
