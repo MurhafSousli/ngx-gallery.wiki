@@ -9,9 +9,6 @@
   * [Gallery API](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-API)
   * [Responsiveness](https://github.com/MurhafSousli/ngx-gallery/wiki/Responsiveness)
 
-- **Recipes**
-  * *Coming soon*
-
 - **Lightbox**
 
   * [Lightbox installation](https://github.com/MurhafSousli/ngx-gallery/wiki/Lightbox)
