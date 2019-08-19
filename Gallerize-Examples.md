@@ -91,10 +91,10 @@ Here is a [multiple gallerize stackblitz](https://stackblitz.com/edit/ngx-galler
 
 Here is a [Gallerize on gallery stackblitz](https://stackblitz.com/edit/ngx-gallery-nqudkt?file=src%2Fapp%2Fhome%2Fhome.component.html)
 
+***
 
 ### Set custom config when using `gallerize`
 
-Have you tried setting the global config?
 
 ```ts
 GalleryModule.withConfig({
