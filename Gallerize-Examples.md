@@ -90,3 +90,23 @@ Here is a [multiple gallerize stackblitz](https://stackblitz.com/edit/ngx-galler
 ```
 
 Here is a [Gallerize on gallery stackblitz](https://stackblitz.com/edit/ngx-gallery-nqudkt?file=src%2Fapp%2Fhome%2Fhome.component.html)
+
+
+### Set custom config when using `gallerize`
+
+Have you tried setting the global config?
+
+```ts
+GalleryModule.withConfig({
+  loadingMode: 'indeterminate'
+}),
+```
+Here is a demo https://stackblitz.com/edit/ngx-gallery-multiple-gallerize
+
+```ts
+constructor(gallery: Gallery) {
+  gallery.ref('gallery-1').setConfig({
+    loadingMode: 'indeterminate'
+  })
+}
+```
