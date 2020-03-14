@@ -90,7 +90,7 @@ Use the `GalleryRef` to access and control a gallery, useful for the lightbox mo
 You can use to set the default config for all galleries.
 
 ```ts
-GalleryModule.forRoot({
+GalleryModule.withConfig({
   loop: true
 })
 ```
