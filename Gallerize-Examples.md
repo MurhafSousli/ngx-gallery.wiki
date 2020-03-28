@@ -98,7 +98,7 @@ Here is a [Gallerize on gallery stackblitz](https://stackblitz.com/edit/ngx-gall
 
 ```ts
 GalleryModule.withConfig({
-  loadingMode: 'indeterminate'
+  thumbPosition: 'bottom'
 }),
 ```
 Here is a demo https://stackblitz.com/edit/ngx-gallery-multiple-gallerize
@@ -106,7 +106,7 @@ Here is a demo https://stackblitz.com/edit/ngx-gallery-multiple-gallerize
 ```ts
 constructor(gallery: Gallery) {
   gallery.ref('gallery-1').setConfig({
-    loadingMode: 'indeterminate'
+    thumbPosition: 'bottom'
   })
 }
 ```
