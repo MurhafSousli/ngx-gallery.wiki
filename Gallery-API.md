@@ -13,7 +13,7 @@ Here is the list of inputs, outputs, and functions available in the `GalleryComp
 | **[imageSize]**               | `cover`       | Image size `cover` or `contain`                                     |
 | **[items]**                   | [ ]           | Load items array `GalleryItem[]`                                    |
 | **[loadingStrategy]**         | `default`     | Set how items should load `default`, `lazy` and `preload`           |
-| **[loadingMode]**             | `determinate` | `determinate` will show image loading progress (it downloads images using HttpClient). `indeterminate` will use the native loader. |
+| ~**[loadingMode]**~           | ~`determinate`~ | ~`determinate` will show image loading progress  `indeterminate` will use the native loader.~ |
 | **[slidingDirection]**        | `horizontal`  | Set sliding direction `horizontal`, `vertical`                      |
 | **[itemTemplate]**            | null          | Custom item template                                                |
 | **[thumbTemplate]**           | null          | Custom thumbnail template                                           |
@@ -110,7 +110,7 @@ Here are the available options in `GalleryConfig`
 | ---------------------- |-------------- | --------------------------------------------------------- |
 | **gestures**           | true          | Use touch events (require hammer.js)                      |
 | **loadingStrategy**    | `default`     | Set how items should load `default`, `lazy` and `preload` |
-| **loadingMode**        | `determinate` | `determinate` will show image loading progress (it downloads images using HttpClient). `indeterminate` will use the native loader. |
+| ~**[loadingMode]**~           | ~`determinate`~ | ~`determinate` will show image loading progress  `indeterminate` will use the native loader.~ |
 | **slidingDirection**   | `horizontal`  | Set sliding direction `horizontal`, `vertical`            |
 | **loop**               | false         | loop for `next()` and `prev()` functions                  |
 | **panSensitivity**     | 25            | Sliding sensitivity                                       |
