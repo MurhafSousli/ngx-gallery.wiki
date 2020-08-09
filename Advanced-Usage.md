@@ -47,7 +47,7 @@ When using a custom template, additional context data can be used to render the 
 
 ```ts
 import { Component, OnInit } from '@angular/core';
-import { Gallery, GalleryRef } from '@ngx-gallery/core';
+import { Gallery, GalleryRef } from 'ng-gallery';
 
 @Component({...})
 export class AppComponent implements OnInit {
