@@ -4,7 +4,7 @@ If you want to change gallery's style on small screens, such as thumbnail positi
 
 ```ts
 import { BreakpointObserver, Breakpoints } from '@angular/cdk/layout';
-import { GalleryItem, GalleryConfig, ThumbnailPosition } from '@ngx-gallery/core';
+import { GalleryItem, GalleryConfig, ThumbnailPosition } from 'ng-gallery';
 import { Observable } from 'rxjs';
 import { map } from 'rxjs/operators';
 
@@ -50,8 +50,8 @@ class MyComponent {
 
 ```ts
 import { Component } from '@angular/core';
-import { MediaChange, ObservableMedia } from '@angular/flex-layout';
-import { GalleryItem, GalleryConfig, ThumbnailPosition } from '@ngx-gallery/core';
+import { MediaObserver, MediaChange } from '@angular/flex-layout';
+import { GalleryItem, GalleryConfig, ThumbnailPosition } from 'ng-gallery';
 import { Observable } from 'rxjs';
 import { map } from 'rxjs/operators';
 
@@ -71,19 +71,16 @@ export class GalleryExampleComponent {
 
   readonly galleryConfig$: Observable<GalleryConfig>;
 
-  constructor(media: ObservableMedia) {
-
-    this.galleryConfig$ = media.asObservable().pipe(
-      map((res: MediaChange) => {
-        if (res.mqAlias === 'sm' || res.mqAlias === 'xs') {
+  constructor(mediaObserver: MediaObserver) {
+    this.galleryConfig$ = mediaObserver.asObservable().pipe(
+      map((res: MediaChange[]) => {
+        if (res.some((x => x.mqAlias === 'sm' || x.mqAlias === 'xs'))) {
           return {
-            thumbPosition: ThumbnailPosition.Top,
             thumbWidth: 80,
             thumbHeight: 80
           };
         }
         return {
-          thumbPosition: ThumbnailPosition.Left,
           thumbWidth: 120,
           thumbHeight: 90
         };
