@@ -11,7 +11,7 @@ This is done using the template binding
 
 ```ts
 import { Component, OnInit } from '@angular/core';
-import { GalleryItem, ImageItem } from '@ngx-gallery/core';
+import { GalleryItem, ImageItem } from 'ng-gallery';
 
 @Component({
   template: `
@@ -40,7 +40,7 @@ This can be done using the **async** pipe to subscribe to the stream in the temp
 
 ```ts
 import { Component, OnInit } from '@angular/core';
-import { GalleryItem, ImageItem } from '@ngx-gallery/core';
+import { GalleryItem, ImageItem } from 'ng-gallery';
 import { Observable } from 'rxjs';
 import { map } from 'rxjs/operators';
 
@@ -72,7 +72,7 @@ Get the component using `@ViewChild(GalleryComponent)` then add items
 
 ```ts
 import { Component, OnInit } from '@angular/core';
-import { GalleryComponent, ImageItem } from '@ngx-gallery/core';
+import { GalleryComponent, ImageItem } from 'ng-gallery';
 
 @Component({
   template: `
@@ -104,7 +104,7 @@ Use the Gallery service to get the `GalleryRef` by id
 
 ```ts
 import { Component, OnInit } from '@angular/core';
-import { Gallery, GalleryRef, ImageItem } from '@ngx-gallery/core';
+import { Gallery, GalleryRef, ImageItem } from 'ng-gallery';
 
 @Component({
   template: `
