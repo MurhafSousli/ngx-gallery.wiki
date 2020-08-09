@@ -19,3 +19,9 @@
 | **hasBackdrop**        | true          | Lightbox hasBackdrop                                    |
 | **keyboardShortcuts**  | true          | Navigation keyboard shortcuts `right`, `left`, `escape` |
 | **closeIcon**          | svg data      | Set the close button icon, should be a svg data         | 
+| **startAnimationTime** | 150           | The lightbox start animation time in ms                 | 
+| **exitAnimationTime**  | 75            | The lightbox exit animation time in ms                  | 
+| **role**               | 75            | The ARIA role of the lightbox element                   | 
+| **ariaLabel**          | 75            | Aria label to assign to the lightbox element            | 
+| **ariaLabelledBy**     | 75            | ID of the element that should be considered as the lightbox's label | 
+| **ariaDescribedBy**    | 75            | ID of the element that describes the lightbox           | 
