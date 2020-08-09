@@ -1,7 +1,7 @@
 <p align="center">
   <img width="150px" src="https://user-images.githubusercontent.com/8130692/36171173-ad0da54c-1112-11e8-85bf-843c5f70efdc.png" style="max-width:100%;">
 </p>
-<h1 align="center">Angular Gallery v4 </h1>
+<h1 align="center">Angular Gallery v5</h1>
 
 <p align="center">Simplifies the process of creating beautiful image galleries for the web and mobile devices.</p>
 
@@ -15,11 +15,13 @@
 
 ## Overview
 
-This library consists of 3 packages:
+This library consists of 2 packages:
 
-* **@ngx-gallery/core:** provides gallery component and service.
-* **@ngx-gallery/lightbox:** provides a lightbox service that opens the gallery in an overlay.
-* **@ngx-gallery/gallerize:** provides `[gallerize]` directive that automatically add images to the lightbox.
+* **ng-gallery** provides `<gallery>` component and gallery service.
+* **ng-gallery/lightbox** provides `Lightbox` service and `[lightbox]` directive that opens the gallery in a modal.</p>
+  * The package also provides <code class="hljs">[gallerize]</code> directive that automatically adds images to the lightbox.
+
+
 ## Features
 
 * Easy to use
