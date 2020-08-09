@@ -4,13 +4,7 @@
 **NPM**
 
 ```bash
-npm i -S @ngx-gallery/core @ngx-gallery/lightbox @angular/cdk @angular/animations
-```
-
-**YARN**
-
-```bash
-yarn add @ngx-gallery/core @ngx-gallery/lightbox @angular/cdk @angular/animations
+npm i ng-gallery @angular/cdk
 ```
 
 ## Usage
@@ -18,8 +12,8 @@ yarn add @ngx-gallery/core @ngx-gallery/lightbox @angular/cdk @angular/animation
 #### 1. Import `GalleryModule` and `LightboxModule` in the root module
 
 ```ts
-import { GalleryModule } from  '@ngx-gallery/core';
-import { LightboxModule } from  '@ngx-gallery/lightbox';
+import { GalleryModule } from  'ng-gallery';
+import { LightboxModule } from  'ng-gallery/lightbox';
 
 @NgModule({
  imports: [
@@ -33,7 +27,7 @@ Use `LightboxModule.withConfig({ ... })` to set config that applies on the modul
 
 #### 2. Pass the gallery reference id to the lightbox service to open
 
-check the [Lightbox Usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Lightbox-Usage) or see it in action in the [Lightbox Example](https://murhafsousli.github.io/ngx-gallery/#/advanced).
+check the [Lightbox Usage](https://ngx-gallery.netlify.app/#/lightbox).
 
 
 ### Global Configuration
@@ -43,7 +37,7 @@ To set global configuration that applies on all lightbox overlays across the app
 **Example:**
 
 ```ts
-import { LIGHTBOX_CONFIG } from '@ngx-gallery/lightbox';
+import { LIGHTBOX_CONFIG } from 'ng-gallery/lightbox';
 
 @NgModule({
   providers: [
