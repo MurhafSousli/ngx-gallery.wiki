@@ -7,34 +7,18 @@ The directive `gallerize` is used to create lightbox gallery from image elements
  - If used on `HTMLElement`, it detects the images and hooks their clicks to the lightbox.
  - If used on `<gallery>`, it hooks the images click to the lightbox.
 
-## Installation
-
-**NPM**
-
-```bash
-npm i -S @ngx-gallery/core @ngx-gallery/lightbox @ngx-gallery/gallerize @angular/cdk @angular/animations
-```
-
-**YARN**
-
-```bash
-yarn add @ngx-gallery/core @ngx-gallery/lightbox @ngx-gallery/gallerize @angular/cdk @angular/animations
-```
-
 ## Usage
 
 #### 1. Import `GalleryModule`, `LightboxModule` and `GallerizeModule`
 
 ```ts
-import { GalleryModule } from  '@ngx-gallery/core';
-import { LightboxModule } from  '@ngx-gallery/lightbox';
-import { GallerizeModule } from  '@ngx-gallery/gallerize';
+import { GalleryModule } from  'ng-gallery';
+import { LightboxModule } from  'ng-gallery/lightbox';
 
 @NgModule({
  imports: [
     GalleryModule,
-    GalleryLightbox,
-    GallerizeModule
+    GalleryLightbox
  ]
 })
 ```
@@ -47,4 +31,4 @@ import { GallerizeModule } from  '@ngx-gallery/gallerize';
 </div>
 ```
 
-See [Gallerize Examples](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-Examples)
+See [Gallerize Examples](https://ngx-gallery.netlify.app/#/gallerize)
