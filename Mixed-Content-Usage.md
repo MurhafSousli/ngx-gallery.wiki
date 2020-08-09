@@ -2,7 +2,7 @@
 
 ```ts
 import { Component, OnInit } from '@angular/core';
-import { Gallery, GalleryRef } from '@ngx-gallery/core';
+import { Gallery, GalleryRef } from 'ng-gallery';
 
 @Component({...})
 export class AppComponent implements OnInit {
@@ -47,4 +47,4 @@ export class AppComponent implements OnInit {
 }
 ```
 
-See [Advanced Example Demo](https://murhafsousli.github.io/ngx-gallery/#/advanced).
+See [Advanced Example Demo](https://ngx-gallery.netlify.app/#/advanced).
