@@ -18,7 +18,7 @@ import { LightboxModule } from  'ng-gallery/lightbox';
 @NgModule({
  imports: [
     GalleryModule,
-    GalleryLightbox
+    LightboxModule
  ]
 })
 ```
