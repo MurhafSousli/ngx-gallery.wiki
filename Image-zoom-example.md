@@ -1,6 +1,6 @@
-**The image zoom feature is not built-in feature in `ng-gallery`! however, you can integrate any image zoom plugins in the gallery.
+The zooming feature is available out of the box in `ng-gallery`! however, you can integrate any image zoom plugins you want.
 
-Here is a [stackblitz example](https://stackblitz.com/edit/ngx-gallery-imageviewer) how to integrate [ngx-imageviewer](https://github.com/hallysonh/ngx-imageviewer)
+Here is a [stackblitz example](https://stackblitz.com/edit/ngx-gallery-imageviewer) how to integrate [ngx-imageviewer](https://github.com/hallysonh/ngx-imageviewer) with the gallery 
 
 ```xml
 <gallery id="basic-test" fluid [items]="items" [itemTemplate]="itemTemplate" [gestures]="false"></gallery>
