@@ -131,7 +131,7 @@ Here are the available options in `GalleryConfig`
 | **playerInterval**     | 3000          | Slide show interval                                       |
 | **navIcon**            | default icon  | An inline svg data for the next and prev navigation       |
 | **loadingIcon**        | default icon  | An inline svg data for the image loader icon              |
-| **loadingError**.      | null          | Error template to display when image fail to load         |
+| **loadingError**       | null          | Error template to display when image fail to load         |
 
 ## Gallery Service API
 
