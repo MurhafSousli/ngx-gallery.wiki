@@ -41,6 +41,8 @@ This library consists of 2 packages:
 
 The current solution won't work properly for a large set of gallery items, use up to 30 at a time.
 
+> This will be fixed by a future version
+
 ## Support
 
 Please give **NgxGallery** a :star: 
