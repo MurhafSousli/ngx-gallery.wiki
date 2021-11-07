@@ -32,6 +32,7 @@ Here is the list of inputs, outputs, and functions available in the `GalleryComp
 | **[thumbWidth]**              | 120           | Thumbnail width                                                     |
 | **[thumbHeight]**             | 90            | Thumbnail height                                                    |
 | **[thumbPosition]**           | `bottom`      | Thumbnails position `top`, `left`, `right`, `bottom`                |
+| **[thumbView]**.              | `default`     | Thumbnails view `default` or `contain`                              |
 | **[autoPlay]**                | false         | Start slide show automatically                                      |
 | **[playerInterval]**          | 3000          | Slide show interval                                                 |
 | **[disableThumb]**            | false         | Disable Thumbnails clicks                                           |
@@ -126,6 +127,7 @@ Here are the available options in `GalleryConfig`
 | **thumbWidth**         | 120           | Thumbnail width                                           |
 | **thumbHeight**        | 90            | Thumbnail height                                          |
 | **thumbPosition**      | `bottom`      | Thumbnails position `top`, `left`, `right`, `bottom`      |
+| **thumbView**.         | `default`     | Thumbnails view `default` or `contain`                    |
 | **thumbMode**          | `strict`      | Thumbnails sliding mode `strict` or `free`                |
 | **disableThumb**       | false         | Disable Thumbnails clicks                                 |
 | **autoPlay**           | false         | Start slide show automatically                            |
