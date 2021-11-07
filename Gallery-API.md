@@ -111,7 +111,6 @@ Here are the available options in `GalleryConfig`
 | ---------------------- |-------------- | --------------------------------------------------------- |
 | **gestures**           | true          | Use touch events (require hammer.js)                      |
 | **loadingStrategy**    | `default`     | Set how items should load `default`, `lazy` and `preload` |
-| ~**[loadingMode]**~           | ~`determinate`~ | ~`determinate` will show image loading progress  `indeterminate` will use the native loader.~ |
 | **slidingDirection**   | `horizontal`  | Set sliding direction `horizontal`, `vertical`            |
 | **loop**               | false         | loop for `next()` and `prev()` functions                  |
 | **panSensitivity**     | 25            | Sliding sensitivity                                       |
