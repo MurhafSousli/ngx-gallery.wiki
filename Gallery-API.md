@@ -75,10 +75,11 @@ Use the `GalleryRef` to access and control a gallery, useful for the lightbox mo
 | **reset()**                                    | Reset gallery to initial state                         |
 | **play(interval?)**                            | Start the slide show                                   |
 | **stop()**                                     | Stop the slide show                                    |
+| **stateSnapshot**.                             | A snapshot of the current gallery state                |
 | **state$**                                     | Stream that emits when gallery state changes           |
 | **config$**                                    | Stream that emits when gallery config changes          |
-| **initialized**                                | Stream that emits when gallery is initialized/reset    |
-| **initialized**                                | Stream that emits when gallery is initialized/reset    |
+| **initialized**                                | Stream that emits when gallery is initialised/reset    |
+| **initialized**                                | Stream that emits when gallery is initialised/reset    |
 | **indexChanged**                               | Stream that emits when current index is changed        |
 | **itemsChanged**                               | Stream that emits when loaded items index is changed   |
 | **itemClick**                                  | Stream that emits when an item is clicked              |
