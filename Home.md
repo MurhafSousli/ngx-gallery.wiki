@@ -39,9 +39,7 @@ This library consists of 2 packages:
 
 ## Note
 
-The current solution won't work properly for a large set of gallery items, use up to 30 at a time.
-
-> This will be fixed by a future version
+The current implementation supports only up to 30 slides at a time, due to browser width limitation.
 
 ## Support
 
