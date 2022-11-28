@@ -9,17 +9,13 @@ Here is the list of inputs, outputs, and functions available in the `GalleryComp
 
 | Name                          | Default       | Description                                                         |
 | ----------------------------- |-------------- | ------------------------------------------------------------------- |
-| **fluid**                     |               | Full screen width gallery (an attribute not an input)               |
 | **[imageSize]**               | `cover`       | Image size `cover` or `contain`                                     |
 | **[items]**                   | [ ]           | Load items array `GalleryItem[]`                                    |
 | **[loadingStrategy]**         | `default`     | Set how items should load `default`, `lazy` and `preload`           |
 | **[slidingDirection]**        | `horizontal`  | Set sliding direction `horizontal`, `vertical`                      |
 | **[itemTemplate]**            | null          | Custom item template                                                |
 | **[thumbTemplate]**           | null          | Custom thumbnail template                                           |
-| **[gestures]**                | true          | Use touch events (requires hammer.js)                               |
 | **[loop]**                    | true          | loop for `next()` and `prev()` functions                            |
-| **[panSensitivity]**          | 25            | Sliding sensitivity                                                 |
-| **[zoomOut]**                 | 0             | Zoom out of the main slider                                         |
 | **[nav]**                     | true          | Show navigation buttons                                             |
 | **[counter]**                 | true          | Show counter                                                        |
 | **[counterPosition]**         | `top`         | Counter position `top` or `bottom`                                  |
@@ -27,7 +23,6 @@ Here is the list of inputs, outputs, and functions available in the `GalleryComp
 | **[dotsSize]**                | 30            | Dots size                                                           |
 | **[dotsPosition]**            | `bottom`      | Dots position `top` or `bottom`                                     |
 | **[thumb]**                   | true          | Show thumbnails navigation                                          |
-| **[thumbMode]**               | `strict`      | Thumbnails sliding mode `strict` or `free`                          |
 | **[thumbWidth]**              | 120           | Thumbnail width                                                     |
 | **[thumbHeight]**             | 90            | Thumbnail height                                                    |
 | **[thumbPosition]**           | `bottom`      | Thumbnails position `top`, `left`, `right`, `bottom`                |
@@ -110,13 +105,9 @@ Here are the available options in `GalleryConfig`
 
 | Name                   | Default       | Description                                               |
 | ---------------------- |-------------- | --------------------------------------------------------- |
-| **gestures**           | true          | Use touch events (require hammer.js)                      |
-| **reserveGesturesAction** | false      | Prevent mobile browser from scrolling while user is sliding the gallery |
 | **loadingStrategy**    | `default`     | Set how items should load `default`, `lazy` and `preload` |
 | **slidingDirection**   | `horizontal`  | Set sliding direction `horizontal`, `vertical`            |
 | **loop**               | false         | loop for `next()` and `prev()` functions                  |
-| **panSensitivity**     | 25            | Sliding sensitivity                                       |
-| **zoomOut**            | 0             | Zoom out of the main slider                               |
 | **counter**            | true          | Show counter                                              |
 | **counterPosition**    | `top`         | Counter position `top` or `bottom`                        |
 | **nav**                | true          | Show next and prev navigation                             |
@@ -128,7 +119,6 @@ Here are the available options in `GalleryConfig`
 | **thumbHeight**        | 90            | Thumbnail height                                          |
 | **thumbPosition**      | `bottom`      | Thumbnails position `top`, `left`, `right`, `bottom`      |
 | **thumbView**.         | `default`     | Thumbnails view `default` or `contain`                    |
-| **thumbMode**          | `strict`      | Thumbnails sliding mode `strict` or `free`                |
 | **disableThumb**       | false         | Disable Thumbnails clicks                                 |
 | **autoPlay**           | false         | Start slide show automatically                            |
 | **playerInterval**     | 3000          | Slide show interval                                       |
