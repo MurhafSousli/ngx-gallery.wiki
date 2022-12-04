@@ -30,7 +30,6 @@ Here is the list of inputs, outputs, and functions available in the `GalleryComp
 | **[autoPlay]**                | false         | Start slide show automatically                                      |
 | **[playerInterval]**          | 3000          | Slide show interval                                                 |
 | **[disableThumb]**            | false         | Disable Thumbnails clicks                                           |
-| **[reserveGesturesAction]**   | false         | Prevent mobile browser from scrolling while user is sliding the gallery |
 | **(indexChange)**             |               | Stream that emits when current index changes                        |
 | **(itemsChange)**             |               | Stream that emits when items change                                 |
 | **(itemClick)**               |               | Stream that emits when an item is clicked                           |
