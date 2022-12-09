@@ -32,14 +32,11 @@ This library consists of 2 packages:
 * Navigation
 * Auto-detect
 * Lightbox
+* Auto-height
 * Error handling support
 * Multiple instances support
 * Gestures support
 * Universal support
-
-## Note
-
-The current implementation supports only up to 30 slides at a time, due to browser width limitation.
 
 ## Support
 
