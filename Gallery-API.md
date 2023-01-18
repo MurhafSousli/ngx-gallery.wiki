@@ -12,6 +12,7 @@ Here is the list of inputs, outputs, and functions available in the `GalleryComp
 | **fluid**                     |               | Full screen width gallery (an attribute not an input)               |
 | **[imageSize]**               | `cover`       | Image size `cover` or `contain`                                     |
 | **[items]**                   | [ ]           | Load items array `GalleryItem[]`                                    |
+| **[loadingAttr]**             | `lazy`        | Set the loading attribute for `img` and `iframe` elements           |
 | **[loadingStrategy]**         | `default`     | Set how items should load `default`, `lazy` and `preload`           |
 | **[slidingDirection]**        | `horizontal`  | Set sliding direction `horizontal`, `vertical`                      |
 | **[itemTemplate]**            | null          | Custom item template                                                |
@@ -112,6 +113,7 @@ Here are the available options in `GalleryConfig`
 | ---------------------- |-------------- | --------------------------------------------------------- |
 | **gestures**           | true          | Use touch events (require hammer.js)                      |
 | **reserveGesturesAction** | false      | Prevent mobile browser from scrolling while user is sliding the gallery |
+| **loadingAttr**        | `lazy`        | Set the loading attribute for `img` and `iframe` elements |
 | **loadingStrategy**    | `default`     | Set how items should load `default`, `lazy` and `preload` |
 | **slidingDirection**   | `horizontal`  | Set sliding direction `horizontal`, `vertical`            |
 | **loop**               | false         | loop for `next()` and `prev()` functions                  |
