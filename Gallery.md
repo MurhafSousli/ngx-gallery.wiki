@@ -55,7 +55,7 @@ export class AppModule { }
 
 And just import `GalleryModule` in the feature module(s) 
 
-## Gesture Support (optional)
+## Mouse Sliding (optional)
 
 Gallery Module relies on HammerJS for gestures, make sure it is loaded into the application.
 
