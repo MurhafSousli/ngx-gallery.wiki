@@ -5,8 +5,7 @@ If you want to change gallery's style on small screens, such as thumbnail positi
 ```ts
 import { BreakpointObserver, Breakpoints } from '@angular/cdk/layout';
 import { GalleryItem, GalleryConfig, ThumbnailPosition } from 'ng-gallery';
-import { Observable } from 'rxjs';
-import { map } from 'rxjs/operators';
+import { Observable, map } from 'rxjs';
 
 @Component({
   selector: 'gallery-example',
