@@ -66,7 +66,7 @@ To install via npm, use the following command:
 **NPM**
 
 ```bash
-npm i hammer.js
+npm i hammerjs
 ```
 
 After installing, import it in `polyfills.ts`
