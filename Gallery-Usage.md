@@ -32,38 +32,6 @@ export class AppComponent implements OnInit {
 }
 ```
 
-### Stream Example
-
-Another way is to convert a stream of data to a stream of gallery items using the map operator.
-
-This can be done using the **async** pipe to subscribe to the stream in the template.
-
-```ts
-import { Component, OnInit } from '@angular/core';
-import { GalleryItem, ImageItem } from 'ng-gallery';
-import { Observable } from 'rxjs';
-import { map } from 'rxjs/operators';
-
-@Component({
-  template: `
-    <gallery [items]="images$ | async"></gallery>
-  `
-})
-export class AppComponent implements OnInit {
-
-  images$: Observable<GalleryItem[]>;
-
-  constructor(private _http: HttpClient){
-  }
-
-  ngOnInit() {
-    this.images$ = this._http.get('REQUEST_URL').pipe(
-      map(res => new ImageItem({ src: res.srcUrl, thumb: res.thumbUrl }))
-    );
-  }
-}
-```
-
 ### By accessing `GalleryComponent`
 
 Alternatively, The gallery can be accessed using the component reference.
