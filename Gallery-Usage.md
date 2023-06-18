@@ -1,7 +1,6 @@
+![image](https://github.com/MurhafSousli/ngx-gallery/assets/8130692/f1251d77-f19e-49b8-8b1c-2ac244bac706)
 
-![image](https://user-images.githubusercontent.com/8130692/42192278-7ed297ac-7e70-11e8-8009-b2a29a4d32c6.png)
-
-There are couple of ways to set the gallery items, here are some examples:
+There are a couple of ways to set the gallery items, here are some examples:
 
 ### Basic example using the template binding
 
@@ -11,19 +10,21 @@ This is done using the template binding
 
 ```ts
 import { Component, OnInit } from '@angular/core';
-import { GalleryItem, ImageItem } from 'ng-gallery';
+import { GalleryModule, GalleryItem, ImageItem } from 'ng-gallery';
 
 @Component({
   template: `
     <gallery [items]="images"></gallery>
-  `
+  `,
+  standalone: true,
+  imports: [GalleryModule]
 })
 export class AppComponent implements OnInit {
 
   images: GalleryItem[];
 
   ngOnInit() {
-    // Set gallery items array
+    // Set items array
     this.images = [
       new ImageItem({ src: 'IMAGE_SRC_URL', thumb: 'IMAGE_THUMBNAIL_URL' })),
       // ... more items
@@ -40,12 +41,14 @@ Get the component using `@ViewChild(GalleryComponent)` then add items
 
 ```ts
 import { Component, OnInit } from '@angular/core';
-import { GalleryComponent, ImageItem } from 'ng-gallery';
+import { GalleryModule, GalleryComponent, ImageItem } from 'ng-gallery';
 
 @Component({
   template: `
     <gallery></gallery>
-  `
+  `,
+  standalone: true,
+  imports: [GalleryModule]
 })
 export class AppComponent implements OnInit {
 
@@ -72,12 +75,14 @@ Use the Gallery service to get the `GalleryRef` by id
 
 ```ts
 import { Component, OnInit } from '@angular/core';
-import { Gallery, GalleryRef, ImageItem } from 'ng-gallery';
+import { GalleryModule, Gallery, GalleryRef, ImageItem } from 'ng-gallery';
 
 @Component({
   template: `
     <gallery id="myGallery"></gallery>
-  `
+  `,
+  standalone: true,
+  imports: [GalleryModule]
 })
 export class AppComponent implements OnInit {
 
@@ -85,7 +90,7 @@ export class AppComponent implements OnInit {
   }
 
   ngOnInit() {
-    // Get the gallery reference by id, default: 'root'
+    // Get the galleryRef by id
     const galleryRef = gallery.ref('myGallery');
 
     // Add items individually
