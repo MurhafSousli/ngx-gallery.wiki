@@ -13,12 +13,8 @@
 
   * [Lightbox installation](https://github.com/MurhafSousli/ngx-gallery/wiki/Lightbox)
   * [Lightbox usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Lightbox-Usage)
-  * [Lightbox API](https://github.com/MurhafSousli/ngx-gallery/wiki/Lightbox-API)
-
-- **Gallerize**
-
-  * [Gallerize installation](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize)
   * [Gallerize usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-Examples)
+  * [Lightbox API](https://github.com/MurhafSousli/ngx-gallery/wiki/Lightbox-API)
 
 - **Others**
   * [Gallery auto-height example](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-auto-height)
