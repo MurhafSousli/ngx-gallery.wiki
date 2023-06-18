@@ -47,10 +47,16 @@ When using a custom template, additional context data can be used to render the 
 
 ```ts
 import { Component, OnInit } from '@angular/core';
-import { Gallery, GalleryRef } from 'ng-gallery';
+import { CommonModule } from '@angular/common';
+import { GalleryModule, Gallery, GalleryRef } from 'ng-gallery';
 
-@Component({...})
-export class AppComponent implements OnInit {
+@Component({
+  selector: 'advanced-example',
+  templateUrl: './advanced-example.html',
+  standalone: true,
+  imports: [GalleryModule, CommonModule]
+})
+export class AdvancedExampleComponent implements OnInit {
 
   galleryId = 'mixedExample';
 
@@ -67,6 +73,16 @@ export class AppComponent implements OnInit {
 
     galleryRef.addVideo({
       src: 'VIDEO_URL',
+      thumb: '(OPTIONAL)VIDEO_THUMBNAIL_URL',
+      poster: '(OPTIONAL)VIDEO_POSTER_URL'
+    });
+
+    // Add a video item with multiple url sources
+    galleryRef.addVideo({
+      src: [
+        { url: 'MP4_URL', type: 'video/mp4' },
+        { url: 'OGG_URL', type: 'video/ogg' }
+      ],
       thumb: '(OPTIONAL)VIDEO_THUMBNAIL_URL',
       poster: '(OPTIONAL)VIDEO_POSTER_URL'
     });
