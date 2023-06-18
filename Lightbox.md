@@ -1,4 +1,3 @@
-
 ## Installation
 
 **NPM**
@@ -9,25 +8,16 @@ npm i ng-gallery @angular/cdk
 
 ## Usage
 
-#### 1. Import `GalleryModule` and `LightboxModule` in the root module
+- Import the CDK overlay-prebuilt CSS file in your global styles.
 
-```ts
-import { GalleryModule } from  'ng-gallery';
-import { LightboxModule } from  'ng-gallery/lightbox';
-
-@NgModule({
- imports: [
-    GalleryModule,
-    LightboxModule
- ]
-})
+```css
+@import '~@angular/cdk/overlay-prebuilt.css';
 ```
 
-Use `LightboxModule.withConfig({ ... })` to set config that applies on the module and its children
+ > If you're already using Material, you can skip importing the prebuilt overlay styles.
 
-#### 2. Pass the gallery reference id to the lightbox service to open
+- See [Lightbox Usage](https://ngx-gallery.netlify.app/#/lightbox) and [Gallerize Usage](https://ngx-gallery.netlify.app/#/gallerize).
 
-check the [Lightbox Usage](https://ngx-gallery.netlify.app/#/lightbox).
 
 
 ### Global Configuration
@@ -37,28 +27,17 @@ To set global configuration that applies on all lightbox overlays across the app
 **Example:**
 
 ```ts
-import { LIGHTBOX_CONFIG } from 'ng-gallery/lightbox';
+import { LIGHTBOX_CONFIG, LightboxConfig } from 'ng-gallery/lightbox';
 
-@NgModule({
+bootstrapApplication(AppComponent, {
   providers: [
     {
       provide: LIGHTBOX_CONFIG,
       useValue: {
-        keyboardShortcuts: false
-      }
+        keyboardShortcuts: false,
+        exitAnimationTime: 1000
+      } as LightboxConfig
     }
   ]
 })
-export class AppModule { }
 ```
-
-And just import `LightboxModule` in the feature module(s)
-
-
-#### 3. Import the CDK overly-prebuilt CSS file in your global styles
-
-```scss
-@import '~@angular/cdk/overlay-prebuilt.css';
-```
-
- > If you are using Angular Material then you don't need to import the CDK overlay prebuilt CSS file
