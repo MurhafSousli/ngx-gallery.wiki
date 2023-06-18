@@ -3,9 +3,12 @@ If you want to change gallery's style on small screens, such as thumbnail positi
 **CDK Example:**
 
 ```ts
+import { Component, OnInit } from '@angular/core';
+import { CommonModule } from '@angular/common';
 import { BreakpointObserver, Breakpoints } from '@angular/cdk/layout';
 import { GalleryItem, GalleryConfig, ThumbnailPosition } from 'ng-gallery';
 import { Observable, map } from 'rxjs';
+
 
 @Component({
   selector: 'gallery-example',
@@ -15,7 +18,9 @@ import { Observable, map } from 'rxjs';
                [thumbWidth]="config.thumbWidth"
                [thumbHeight]="config.thumbHeight"
                [thumbPosition]="config.thumbPosition"></gallery>
-  `
+  `,
+  standalone: true,
+  imports: [GalleryModule, CommonModule]
 })
 class MyComponent {
   galleryConfig$: Observable<GalleryConfig>;
