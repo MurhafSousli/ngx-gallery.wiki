@@ -16,7 +16,8 @@ npm i ng-gallery @angular/cdk
 
  > If you're already using Material, you can skip importing the prebuilt overlay styles.
 
-- See [Lightbox Usage](https://ngx-gallery.netlify.app/#/lightbox) and [Gallerize Usage](https://ngx-gallery.netlify.app/#/gallerize).
+- For lightbox usage, see [Lightbox Usage](https://github.com/MurhafSousli/ngx-gallery/wiki/lightbox) | [Lightbox Usage Demo](https://ngx-gallery.netlify.app/#/lightbox).
+- For gallerize usage, see [Gallerize usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize) | [Gallerize Usage Demo](https://ngx-gallery.netlify.app/#/gallerize).
 
 
 
