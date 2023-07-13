@@ -10,7 +10,7 @@ The directives are: `*galleryItemDef`, `*galleryImageDef`, `*galleryThumbDef`, `
 
 ```html
 <gallery>
-  <div *galleryItemDef="let item; type as type">
+  <div *galleryItemDef="let item; let type = type">
     <div *ngIf="type === 'image'">
       <img [src]="item.src">
     </div>
@@ -32,9 +32,9 @@ The directives are: `*galleryItemDef`, `*galleryImageDef`, `*galleryThumbDef`, `
 ```html
 <gallery>
   <ng-container *galleryImageDef="let item; let active = active">
-    <span *ngIf="active" @slideAnimation class="item-text">
+    <div *ngIf="active" class="item-text">
       {{ item?.alt }}
-    </span>
+    </div>
   </ng-container>
 </gallery>
 ```
