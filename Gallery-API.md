@@ -15,8 +15,8 @@ Here is the list of inputs, outputs, and functions available in the `GalleryComp
 | **[loadingAttr]**             | `lazy`        | Set the loading attribute for `img` and `iframe` elements           |
 | **[loadingStrategy]**         | `default`     | Set how items should load `default`, `lazy` and `preload`           |
 | **[slidingDirection]**        | `horizontal`  | Set sliding direction `horizontal`, `vertical`                      |
-| **[itemTemplate]**            | null          | Custom item template                                                |
-| **[thumbTemplate]**           | null          | Custom thumbnail template                                           |
+| ~**[itemTemplate]**~          |               | ~Custom item template~ (removed in >= v11)                          |
+| ~**[thumbTemplate]**~         |               | ~Custom thumbnail template~ (removed in >= v11)                     |
 | **[gestures]**                | true          | Use touch events (requires hammer.js)                               |
 | **[loop]**                    | true          | loop for `next()` and `prev()` functions                            |
 | **[panSensitivity]**          | 25            | Sliding sensitivity                                                 |
