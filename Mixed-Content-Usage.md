@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/8130692/49013252-28ae6280-f18d-11e8-873a-8d727af34d4a.png)
+![image](https://github.com/MurhafSousli/ngx-gallery/assets/8130692/85bfab45-ad0b-40e5-ae72-146b4da524e0)
 
 ```ts
 import { Component, OnInit } from '@angular/core';
