@@ -1,3 +1,5 @@
+> This only applies for version <= 10, for usage with the latest version, please refer to [this section](https://github.com/MurhafSousli/ngx-gallery/wiki/Custom-Templates).
+
 ![image](https://user-images.githubusercontent.com/8130692/42195915-ef65cdfa-7e83-11e8-8e06-700126f4b11c.png)
 
 The templates of the gallery item and the thumbnail can be extended by defining a custom template, then the content can be provided as an `<ng-template>`
