@@ -134,9 +134,13 @@ Here are the available options in `GalleryConfig`
 | **disableThumb**       | false         | Disable Thumbnails clicks                                 |
 | **autoPlay**           | false         | Start slide show automatically                            |
 | **playerInterval**     | 3000          | Slide show interval                                       |
-| **navIcon**            | default icon  | An inline svg data for the next and prev navigation       |
-| **loadingIcon**        | default icon  | An inline svg data for the image loader icon              |
-| **loadingError**       | null          | Error template to display when image fail to load         |
+| **navIcon**            | default icon  | An inline SVG data for the next and prev navigation       |
+| **loadingIcon**        | default icon  | An inline SVG data for the image loader icon              |
+| **loadingError**       |               | Error template to display when image fail to load         |
+| **itemTemplate**       |               | Custom template that overrides any type of item template  |
+| **imageTemplate**      |               | Custom template to extend image templates                 |
+| **thumbTemplate**      |               | Custom template to extend thumb templates                 |
+| **boxTemplate**        |               | Custom template to display a static overlay over items    |
 
 ## Gallery Service API
 
