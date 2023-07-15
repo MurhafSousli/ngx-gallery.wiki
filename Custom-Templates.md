@@ -4,7 +4,7 @@ The directives are: `*galleryItemDef`, `*galleryImageDef`, `*galleryThumbDef`, `
 
 ### GalleryItemDef
 
-`GalleryItemDef`: overrides gallery item template, useful if you want create your own gallery template for any type from scratch.
+`*galleryItemDef`: overrides gallery item template, useful if you want create your own gallery template for any type from scratch.
 
 **Example:**
 
@@ -25,7 +25,7 @@ The directives are: `*galleryItemDef`, `*galleryImageDef`, `*galleryThumbDef`, `
 
 ### GalleryImageDef
 
-`galleryImageDef`: applies only on image items - the image will still be displayed, but this adds an custom inner template, useful to add text overlay on top of the image.
+`*galleryImageDef`: applies only on image items - the image will still be displayed, but this adds an custom inner template, useful to add text overlay on top of the image.
 
 **Example:**
 
@@ -41,7 +41,7 @@ The directives are: `*galleryItemDef`, `*galleryImageDef`, `*galleryThumbDef`, `
 
 ### GalleryThumbDef
 
-`galleryThumbDef`: applies on all thumbnails types, image will still displayed, but adds an custom inner template.
+`*galleryThumbDef`: applies on all thumbnails types, image will still displayed, but adds an custom inner template.
 
 
 
@@ -67,7 +67,7 @@ The directives are: `*galleryItemDef`, `*galleryImageDef`, `*galleryThumbDef`, `
   /** Index of the item. */
   index?: number;
 
-  /** The type of the item, default ones are 'image', 'video', 'youtube', 'iframe' */
+  /** Type of the item, default ones are 'image', 'video', 'youtube', 'iframe' */
   type?: string;
 
   /** True if this item is the active one. */
@@ -86,7 +86,7 @@ The directives are: `*galleryItemDef`, `*galleryImageDef`, `*galleryThumbDef`, `
 
 ### GalleryBoxDef
 
-`galleryBoxDef` Adds a single static template on top of the gallery items
+`*galleryBoxDef` Adds a single static template on top of the gallery items
 
 ```html
 <gallery>
