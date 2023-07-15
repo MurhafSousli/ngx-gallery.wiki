@@ -5,14 +5,18 @@
   * [Gallery installation](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery)
   * [Basic usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-Usage)
   * [Mixed content usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Mixed-Content-Usage)
-  * [Advanced usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Advanced-Usage)
+  * [Custom templates usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Custom-Templates)
   * [Gallery API](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-API)
   * [Responsiveness](https://github.com/MurhafSousli/ngx-gallery/wiki/Responsiveness)
+
+
+  * [Custom templates <= v10](https://github.com/MurhafSousli/ngx-gallery/wiki/Advanced-Usage)
 
 - **Lightbox**
 
   * [Lightbox installation](https://github.com/MurhafSousli/ngx-gallery/wiki/Lightbox)
   * [Lightbox usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Lightbox-Usage)
+  * [Custom templates usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Custom-templates-for-lightbox)
   * [Gallerize usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallerize-Examples)
   * [Lightbox API](https://github.com/MurhafSousli/ngx-gallery/wiki/Lightbox-API)
 
