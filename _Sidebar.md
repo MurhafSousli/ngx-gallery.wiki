@@ -6,7 +6,7 @@
   * [Basic usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-Usage)
   * [Mixed content usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Mixed-Content-Usage)
   * [Custom templates usage](https://github.com/MurhafSousli/ngx-gallery/wiki/Custom-Templates)
-  * ~[Custom templates usage <= v10](https://github.com/MurhafSousli/ngx-gallery/wiki/Advanced-Usage)~
+  * ~[Custom templates usage <= v10](https://github.com/MurhafSousli/ngx-gallery/wiki/Custom-templates-usage-(deprecated))~
   * [Gallery API](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-API)
   * [Responsiveness](https://github.com/MurhafSousli/ngx-gallery/wiki/Responsiveness)
 
