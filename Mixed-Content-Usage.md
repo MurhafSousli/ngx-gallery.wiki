@@ -54,4 +54,4 @@ export class AdvancedExampleComponent implements OnInit {
 }
 ```
 
-See [Advanced Example Demo](https://ngx-gallery.netlify.app/#/advanced).
+See [Mixed Content Example Demo](https://ngx-gallery.netlify.app/#/custom-templates).
