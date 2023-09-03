@@ -2,27 +2,6 @@ In version 11.0.0 and above, a custom set of directives were added to the packag
 
 The directives are: `*galleryItemDef`, `*galleryImageDef`, `*galleryThumbDef`, `*galleryBoxDef`
 
-### GalleryItemDef
-
-`*galleryItemDef`: overrides gallery item template, useful if you want create your own gallery template for any type from scratch.
-
-**Example:**
-
-```html
-<gallery>
-  <div *galleryItemDef="let item; let type = type">
-    <div *ngIf="type === 'image'">
-      <img [src]="item.src">
-    </div>
-    <div *ngIf="type === 'video'">
-      <video>  
-        <source src="item.src">
-      </video>
-    </div>
-  </div>
-</gallery>
-```
-
 ### GalleryImageDef
 
 `*galleryImageDef`: applies only on image items - the image will still be displayed, but this adds an custom inner template, useful to add text overlay on top of the image.
@@ -59,6 +38,54 @@ The directives are: `*galleryItemDef`, `*galleryImageDef`, `*galleryThumbDef`, `
   </ng-container>
 </gallery>
 ```
+
+
+### GalleryItemDef
+
+`*galleryItemDef`: overrides gallery item template, useful if you want create your own gallery template for any type from scratch.
+
+**Example:**
+
+```html
+<gallery>
+  <div *galleryItemDef="let item; let type = type">
+    <div *ngIf="type === 'my-image-template'">
+      <img [src]="item.src">
+    </div>
+    <div *ngIf="type === 'my-video-template'">
+      <video>  
+        <source src="item.src">
+      </video>
+    </div>
+  </div>
+</gallery>
+```
+
+ > When using `galleryItemDef` you will need to add the items differently
+
+```ts
+galleryRef.add({
+  type: 'my-image-template',
+  data: {
+    src: 'IMAGE_SRC_URL',
+    thumb: 'IMAGE_THUMBNAIL_URL'
+    alt: 'Test'
+  }
+})
+  
+// or using items array
+const items: GalleryItem[] = [
+  {
+     type: 'my-image-template'
+     data: {
+       src: 'IMAGE_SRC_URL',
+       thumb: 'IMAGE_THUMBNAIL_URL'
+     }
+  }
+  // more items
+];
+```
+
 
 #### Additional context properties that comes with `GalleryItemDef`, `GalleryImageDef` and `GalleryThumbDef` are:
 
