@@ -34,6 +34,7 @@ Here is the list of inputs, outputs, and functions available in the `GalleryComp
 | **[thumbPosition]**           | `bottom`      | Thumbnails position `top`, `left`, `right`, `bottom`                |
 | **[thumbView]**.              | `default`     | Thumbnails view `default` or `contain`                              |
 | **[autoPlay]**                | false         | Start slide show automatically                                      |
+| **[autoHeight]*               | false         | Set gallery height to active item height (only compatible with images) |
 | **[playerInterval]**          | 3000          | Slide show interval                                                 |
 | **[disableThumb]**            | false         | Disable Thumbnails clicks                                           |
 | **[reserveGesturesAction]**   | false         | Prevent mobile browser from scrolling while user is sliding the gallery |
@@ -133,6 +134,7 @@ Here are the available options in `GalleryConfig`
 | **thumbMode**          | `strict`      | Thumbnails sliding mode `strict` or `free`                |
 | **disableThumb**       | false         | Disable Thumbnails clicks                                 |
 | **autoPlay**           | false         | Start slide show automatically                            |
+| **autoHeight*          | false         | Set gallery height to active item height (only compatible with images) |
 | **playerInterval**     | 3000          | Slide show interval                                       |
 | **navIcon**            | default icon  | An inline SVG data for the next and prev navigation       |
 | **loadingIcon**        | default icon  | An inline SVG data for the image loader icon              |
