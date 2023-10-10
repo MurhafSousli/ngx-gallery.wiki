@@ -11,7 +11,7 @@ Here is the list of inputs, outputs, and functions available in the `GalleryComp
 | ----------------------------- |-------------- | ------------------------------------------------------------------- |
 | **[imageSize]**               | `cover`       | Image size `cover` or `contain`                                     |
 | **[thumbImageSize]**          | `cover`       | Thumbnails image size `cover` or `contain`                          |
-| **[thumbDetached]**      | false         | De-attach thumbnails slider from scrolling when active item changes |
+| **[thumbDetached]**           | false         | De-attach thumbnails slider from scrolling when active item changes |
 | **[items]**                   | [ ]           | Load items array `GalleryItem[]`                                    |
 | **[loadingAttr]**             | `lazy`        | Set the loading attribute for `img` and `iframe` elements           |
 | **[loadingStrategy]**         | `default`     | Set how items should load `default`, `lazy` and `preload`           |
