@@ -19,5 +19,4 @@
   * [Lightbox API](https://github.com/MurhafSousli/ngx-gallery/wiki/Lightbox-API)
 
 - **Others**
-  * [Gallery auto-height example](https://github.com/MurhafSousli/ngx-gallery/wiki/Gallery-auto-height)
   * [Image zoom example](https://github.com/MurhafSousli/ngx-gallery/wiki/Image-zoom-example)
