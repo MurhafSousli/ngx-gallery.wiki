@@ -9,18 +9,16 @@ Here is the list of inputs, outputs, and functions available in the `GalleryComp
 
 | Name                          | Default       | Description                                                         |
 | ----------------------------- |-------------- | ------------------------------------------------------------------- |
-| **fluid**                     |               | Full screen width gallery (an attribute not an input)               |
 | **[imageSize]**               | `cover`       | Image size `cover` or `contain`                                     |
+| **[thumbImageSize]**          | `cover`       | Thumbnails image size `cover` or `contain`                          |
+| **[thumbDetached]**      | false         | De-attach thumbnails slider from scrolling when active item changes |
 | **[items]**                   | [ ]           | Load items array `GalleryItem[]`                                    |
 | **[loadingAttr]**             | `lazy`        | Set the loading attribute for `img` and `iframe` elements           |
 | **[loadingStrategy]**         | `default`     | Set how items should load `default`, `lazy` and `preload`           |
 | **[slidingDirection]**        | `horizontal`  | Set sliding direction `horizontal`, `vertical`                      |
 | ~**[itemTemplate]**~          |               | ~Custom item template~ (removed in >= v11)                          |
 | ~**[thumbTemplate]**~         |               | ~Custom thumbnail template~ (removed in >= v11)                     |
-| **[gestures]**                | true          | Use touch events (requires hammer.js)                               |
 | **[loop]**                    | true          | loop for `next()` and `prev()` functions                            |
-| **[panSensitivity]**          | 25            | Sliding sensitivity                                                 |
-| **[zoomOut]**                 | 0             | Zoom out of the main slider                                         |
 | **[nav]**                     | true          | Show navigation buttons                                             |
 | **[counter]**                 | true          | Show counter                                                        |
 | **[counterPosition]**         | `top`         | Counter position `top` or `bottom`                                  |
@@ -33,11 +31,20 @@ Here is the list of inputs, outputs, and functions available in the `GalleryComp
 | **[thumbHeight]**             | 90            | Thumbnail height                                                    |
 | **[thumbPosition]**           | `bottom`      | Thumbnails position `top`, `left`, `right`, `bottom`                |
 | **[thumbView]**               | `default`     | Thumbnails view `default` or `contain`                              |
+| **[slidingDisabled]**         | false         | Disable slider scrolling using touchpad / mobile panning            |
+| **[slidingEase]**             | default ease func | The ease function used to scroll to active item / thumb         |
+| **[slidingDuration]**         | 468           | The duration (ms) used to scroll to active item / thumb             |
+| **[thumbSlidingDisabled]**    | false         | Disable thumbnails scrolling using touchpad / mobile panning        |
+| **[mouseSlidingDisabled]**    | false         | Disable slider scrolling using mouse                                |
+| **[thumbMouseSlidingDisabled]** | false       | Disable thumbnails scrolling using mouse                            |
 | **[autoPlay]**                | false         | Start slide show automatically                                      |
 | **[autoHeight]**              | false         | Set gallery height to active item height (only compatible with images) |
+| **[itemAutosize]**            | false         | Allow each item to fit its image size (only compatible with images) |
+| **[thumbAutosize]**           | false         | Allow each thumb to fit its image size                              |
 | **[playerInterval]**          | 3000          | Slide show interval                                                 |
 | **[disableThumb]**            | false         | Disable Thumbnails clicks                                           |
-| **[reserveGesturesAction]**   | false         | Prevent mobile browser from scrolling while user is sliding the gallery |
+| **[resizeDebounceTime]**      | 0             | The debounce time or delay in (ms) before adapting the gallery to the new size |
+| **[debug]**                   | false         | Display visuals to help debug the gallery                           |
 | **(indexChange)**             |               | Stream that emits when current index changes                        |
 | **(itemsChange)**             |               | Stream that emits when items change                                 |
 | **(itemClick)**               |               | Stream that emits when an item is clicked                           |
@@ -112,14 +119,13 @@ Here are the available options in `GalleryConfig`
 
 | Name                   | Default       | Description                                               |
 | ---------------------- |-------------- | --------------------------------------------------------- |
-| **gestures**           | true          | Use touch events (require hammer.js)                      |
-| **reserveGesturesAction** | false      | Prevent mobile browser from scrolling while user is sliding the gallery |
+| **imageSize**          | `cover`       | Image size `cover` or `contain`                           |
+| **thumbImageSize**     | `cover`       | Thumbnails image size `cover` or `contain`                |
+| **thumbDetached**      | false         | De-attach thumbnails slider from scrolling when active item changes |
 | **loadingAttr**        | `lazy`        | Set the loading attribute for `img` and `iframe` elements |
 | **loadingStrategy**    | `default`     | Set how items should load `default`, `lazy` and `preload` |
 | **slidingDirection**   | `horizontal`  | Set sliding direction `horizontal`, `vertical`            |
 | **loop**               | false         | loop for `next()` and `prev()` functions                  |
-| **panSensitivity**     | 25            | Sliding sensitivity                                       |
-| **zoomOut**            | 0             | Zoom out of the main slider                               |
 | **counter**            | true          | Show counter                                              |
 | **counterPosition**    | `top`         | Counter position `top` or `bottom`                        |
 | **nav**                | true          | Show next and prev navigation                             |
@@ -133,12 +139,24 @@ Here are the available options in `GalleryConfig`
 | **thumbView**          | `default`     | Thumbnails view `default` or `contain`                    |
 | **thumbMode**          | `strict`      | Thumbnails sliding mode `strict` or `free`                |
 | **disableThumb**       | false         | Disable Thumbnails clicks                                 |
+| **slidingDisabled**    | false         | Disable slider scrolling using touchpad / mobile panning  |
+| **thumbSlidingDisabled** | false       | Disable thumbnails scrolling using touchpad / mobile panning |
+| **mouseSlidingDisabled** | false       | Disable slider scrolling using mouse                      |
+| **thumbMouseSlidingDisabled** | false  | Disable thumbnails scrolling using mouse                  |
 | **autoPlay**           | false         | Start slide show automatically                            |
 | **autoHeight**         | false         | Set gallery height to active item height (only compatible with images) |
+| **itemAutosize**       | false         | Allow each item to fit its image size (only compatible with images) |
+| **thumbAutosize**      | false         | Allow each thumb to fit its image size                    |
+| **resizeDebounceTime** | 0           | The debounce time or delay in (ms) before adapting the gallery to the new size |
 | **playerInterval**     | 3000          | Slide show interval                                       |
+| **slidingEase**        | default ease func | The ease function used to scroll to active item / thumb |
+| **slidingDuration**    | 468           | The duration (ms) used to scroll to active item / thumb   |
+| **debug**              | false         | Display visuals to help debug the gallery                 |
 | **navIcon**            | default icon  | An inline SVG data for the next and prev navigation       |
 | **loadingIcon**        | default icon  | An inline SVG data for the image loader icon              |
+| **thumbLoadingIcon**   | default icon  | An inline SVG data for the thumb loader icon              |
 | **loadingError**       |               | Error template to display when image fail to load         |
+| **thumbLoadingError**  |               | Error template to display when thumb fail to load         |
 | **itemTemplate**       |               | Custom template that overrides any type of item template  |
 | **imageTemplate**      |               | Custom template to extend image templates                 |
 | **thumbTemplate**      |               | Custom template to extend thumb templates                 |
