@@ -21,23 +21,6 @@ This library consists of 2 packages:
 * **ng-gallery/lightbox** provides `Lightbox` service and `[lightbox]` directive that opens the gallery in a modal.</p>
   * The package also provides <code class="hljs">[gallerize]</code> directive that automatically adds images to the lightbox.
 
-
-## Features
-
-* Easy to use
-* Massively customizable
-* Images, videos, and iframes
-* Thumbnails
-* Dots
-* Navigation
-* Auto-detect
-* Lightbox
-* Auto-height
-* Error handling support
-* Multiple instances support
-* Gestures support
-* Universal support
-
 ## Support
 
 Please give **NgxGallery** a :star: 
