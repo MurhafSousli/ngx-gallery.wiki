@@ -17,9 +17,9 @@
 
 This library consists of 2 packages:
 
-* **ng-gallery** provides `<gallery>` component and gallery service.
-* **ng-gallery/lightbox** provides `Lightbox` service and `[lightbox]` directive that opens the gallery in a modal.</p>
-  * The package also provides <code class="hljs">[gallerize]</code> directive that automatically adds images to the lightbox.
+* **ng-gallery:** This package includes a `<gallery>` component and a gallery service.
+* **ng-gallery/lightbox:** Within this package, you'll find a lightbox service and a `[lightbox]` directive, designed to facilitate the opening of the gallery within a modal window.
+  * Additionally, this package offers a `[gallerize]` directive, which seamlessly integrates the images into the lightbox.
 
 ## Support
 
