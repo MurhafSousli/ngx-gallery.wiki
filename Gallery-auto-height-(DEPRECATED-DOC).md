@@ -1,3 +1,5 @@
+> This is an old documentation for an older version, `autoHeight` feature is a built-in option in the gallery. 
+
 While the auto-height is not a feature of this plugin, it can still be accomplished by setting the height of the gallery manually.
 
 Assume you display text inside each image, you can use the `(indexChange)` output to set the gallery height manually by adding the height of active text element
