@@ -26,7 +26,7 @@ export class AppComponent implements OnInit {
   ngOnInit() {
     // Set items array
     this.images = [
-      new ImageItem({ src: 'IMAGE_SRC_URL', thumb: 'IMAGE_THUMBNAIL_URL' })),
+      new ImageItem({ src: 'IMAGE_SRC_URL', thumb: 'IMAGE_THUMBNAIL_URL' }),
       // ... more items
     ];
   }
@@ -40,7 +40,7 @@ Alternatively, The gallery can be accessed using the component reference.
 Get the component using `@ViewChild(GalleryComponent)` then add items
 
 ```ts
-import { Component, OnInit } from '@angular/core';
+import { Component, ViewChild, OnInit } from '@angular/core';
 import { GalleryModule, GalleryComponent, ImageItem } from 'ng-gallery';
 
 @Component({
