@@ -9,6 +9,8 @@ Here is the list of inputs, outputs, and functions available in the `GalleryComp
 
 | Name                          | Default       | Description                                                         |
 | ----------------------------- |-------------- | ------------------------------------------------------------------- |
+| **[scrollBehavior]**          | `smooth`      | The transition behavior when the active item is changed             |
+| **[navScrollBehavior]**       | `smooth`      | The transition behavior when the active item is nav is clicked      |
 | **[imageSize]**               | `cover`       | Image size `cover` or `contain`                                     |
 | **[thumbImageSize]**          | `cover`       | Thumbnails image size `cover` or `contain`                          |
 | **[thumbDetached]**           | false         | De-attach thumbnails slider from scrolling when active item changes |
@@ -119,6 +121,8 @@ Here are the available options in `GalleryConfig`
 
 | Name                   | Default       | Description                                               |
 | ---------------------- |-------------- | --------------------------------------------------------- |
+| **scrollBehavior**     | `smooth`      | The transition behavior when the active item is changed   |
+| **navScrollBehavior**  | `smooth`      | The transition behavior when the active item is nav is clicked |
 | **imageSize**          | `cover`       | Image size `cover` or `contain`                           |
 | **thumbImageSize**     | `cover`       | Thumbnails image size `cover` or `contain`                |
 | **thumbDetached**      | false         | De-attach thumbnails slider from scrolling when active item changes |
