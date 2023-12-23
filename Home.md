@@ -21,6 +21,12 @@ This library consists of 2 packages:
 * **ng-gallery/lightbox:** Within this package, you'll find a lightbox service and a `[lightbox]` directive, designed to facilitate the opening of the gallery within a modal window.
   * Additionally, this package offers a `[gallerize]` directive, which seamlessly integrates the images into the lightbox.
 
+***
+
+> ### **For the latest features (v12 Beta):** Check out our [storybook documentation](https://ngx-gallery-next.netlify.app/)
+
+***
+
 ## Support
 
 Please give **NgxGallery** a :star: 
